@@ -1,0 +1,581 @@
+/* ==========================================================================
+   IKRAM DAFFA SAMUDRA GHANI — FULL-STACK WEB DEVELOPER PORTFOLIO SYSTEM
+   Refined Tactile Architecture + Smooth Page Transition Animations
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --surface-subtle: #f1efe9;
+  --ink: #18181b;
+  --muted: #52525b;
+  --border: #18181b;
+  --border-soft: #d4d4d8;
+  --shadow-color: #18181b;
+  --accent: #dc381f;
+  --accent-hover: #b92b15;
+  --accent-soft: #fef2f0;
+  --status-green: #16a34a;
+  --status-bg: #dcfce7;
+  --dot-grid: rgba(24, 24, 27, 0.08);
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark {
+  --bg: #101012;
+  --surface: #18181b;
+  --surface-subtle: #222227;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --border: #3f3f46;
+  --border-soft: #27272a;
+  --shadow-color: #000000;
+  --accent: #ef4423;
+  --accent-hover: #f85a3a;
+  --accent-soft: rgba(239, 68, 35, 0.14);
+  --status-green: #22c55e;
+  --status-bg: rgba(34, 197, 94, 0.14);
+  --dot-grid: rgba(244, 244, 245, 0.06);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--dot-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.65;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ==========================================================================
+   SMOOTH PAGE TRANSITION OVERLAY & CONTENT ENTRANCE ANIMATIONS
+   ========================================================================== */
+.page-transition-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--accent);
+  z-index: 10001;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.32s var(--ease-out-expo);
+  pointer-events: none;
+}
+
+.page-transition-bar.active {
+  transform: scaleX(1);
+}
+
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background-color: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.26s var(--ease-out-expo), transform 0.26s var(--ease-out-expo);
+}
+
+.page-curtain.entering {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: all;
+}
+
+.page-curtain__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 0 var(--shadow-color);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.04em;
+}
+
+.page-curtain__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  animation: pulseAccent 0.9s infinite alternate;
+}
+
+@keyframes pulseAccent {
+  from { transform: scale(0.85); opacity: 0.7; }
+  to { transform: scale(1.2); opacity: 1; }
+}
+
+/* Staggered Page Content Entrance */
+main {
+  animation: pageEnter 0.52s var(--ease-out-expo) both;
+}
+
+body.is-leaving main {
+  opacity: 0;
+  transform: translateY(-12px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s var(--ease-out-expo), transform 0.55s var(--ease-out-expo);
+}
+
+.reveal-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   NAVBAR & NAVIGATION LINKS
+   ========================================================================== */
+.site-navbar {
+  background-color: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--border);
+}
+
+.nav-item-link {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1.5px solid transparent;
+  color: var(--muted);
+  transition: all 0.16s ease;
+}
+
+.nav-item-link:hover {
+  color: var(--ink);
+  background-color: var(--surface-subtle);
+}
+
+.nav-item-link.active {
+  color: #ffffff;
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
+
+html.dark .nav-item-link.active {
+  color: #18181b;
+  background-color: #f4f4f5;
+  border-color: #f4f4f5;
+}
+
+/* ==========================================================================
+   TACTILE BUTTONS
+   ========================================================================== */
+.btn-tactile-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 0 var(--shadow-color);
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+  user-select: none;
+}
+
+.btn-tactile-primary:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--shadow-color);
+}
+
+.btn-tactile-primary:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--shadow-color);
+}
+
+.btn-tactile-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 11px 18px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 0 var(--shadow-color);
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+  user-select: none;
+}
+
+.btn-tactile-secondary:hover {
+  background-color: var(--surface-subtle);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--shadow-color);
+}
+
+.btn-tactile-secondary:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--shadow-color);
+}
+
+.btn-tactile-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  background-color: var(--surface);
+  color: var(--ink);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  box-shadow: 0 3px 0 var(--shadow-color);
+  text-decoration: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+.btn-tactile-sm:hover {
+  background-color: var(--surface-subtle);
+}
+
+.btn-tactile-sm:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--shadow-color);
+}
+
+.btn-tactile-sm.active-filter,
+.btn-tactile-sm[aria-selected="true"] {
+  background-color: var(--accent);
+  color: #ffffff;
+  border-color: var(--border);
+}
+
+/* ==========================================================================
+   CARDS, PROJECT BANNERS & STRUCTURED FRAMES
+   ========================================================================== */
+.tactile-card {
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.6rem;
+  box-shadow: 5px 5px 0 var(--shadow-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.22s var(--ease-out-expo), box-shadow 0.22s var(--ease-out-expo);
+}
+
+.tactile-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 7px 8px 0 var(--shadow-color);
+}
+
+.tactile-frame {
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 6px 6px 0 var(--shadow-color);
+  overflow: hidden;
+  transition: transform 0.24s var(--ease-out-expo), box-shadow 0.24s var(--ease-out-expo);
+}
+
+.tactile-frame:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 var(--shadow-color);
+}
+
+.tactile-frame__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 18px;
+  background-color: var(--surface-subtle);
+  border-bottom: 2px solid var(--border);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.frame-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.frame-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+}
+.frame-dots span:nth-child(1) { background: #ef4444; }
+.frame-dots span:nth-child(2) { background: #f59e0b; }
+.frame-dots span:nth-child(3) { background: #22c55e; }
+
+.tactile-frame__body {
+  padding: 20px;
+}
+
+/* Portrait Frame */
+.portrait-frame {
+  width: 100%;
+  aspect-ratio: 4 / 4.35;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  background: #c81e2b;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 113%;
+  object-fit: cover;
+  object-position: center 12%;
+  display: block;
+}
+
+/* Custom Architectural Preview Panels for Live Vercel Apps */
+.vercel-preview-canvas {
+  min-height: 240px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  color: #f4f4f5;
+}
+
+.vercel-preview-canvas.drapay {
+  background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.22), transparent 58%), #0f172a;
+}
+
+.vercel-preview-canvas.kebab {
+  background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.24), transparent 58%), #18130d;
+}
+
+.vercel-preview-canvas.luckvault {
+  background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.22), transparent 58%), #0d1915;
+}
+
+.vercel-preview-canvas.weldpro {
+  background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.24), transparent 58%), #171412;
+}
+
+.vercel-preview-canvas.toko {
+  background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.22), transparent 58%), #191215;
+}
+
+.live-url-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #ffffff;
+  width: fit-content;
+}
+
+/* ==========================================================================
+   TACTILE THEME SWITCH
+   ========================================================================== */
+.tactile-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 52px;
+  height: 26px;
+}
+
+.tactile-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.tactile-switch .slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: var(--surface-subtle);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 2px 0 var(--shadow-color);
+  transition: 0.25s;
+}
+
+.tactile-switch .slider::before {
+  position: absolute;
+  content: "☀";
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 1.5px;
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1.5px solid var(--border);
+  border-radius: 5px;
+  transition: 0.25s;
+}
+
+.tactile-switch input:checked + .slider {
+  background-color: var(--accent);
+}
+
+.tactile-switch input:checked + .slider::before {
+  content: "☾";
+  background-color: #18181b;
+  color: #ffffff;
+  transform: translateX(24px);
+}
+
+/* ==========================================================================
+   BADGES, INPUTS & TOAST
+   ========================================================================== */
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-soft);
+  background-color: var(--surface-subtle);
+  color: var(--ink);
+}
+
+.badge-pill.accent {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.badge-pill.status {
+  background-color: var(--status-bg);
+  color: var(--status-green);
+  border-color: var(--status-green);
+}
+
+.text-highlight-accent {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.form-field {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.94rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-field:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 3px 3px 0 var(--accent);
+}
+
+.sys-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  background-color: var(--ink);
+  color: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--accent);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 12px 18px;
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.22s ease;
+}
+
+.sys-toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main, .reveal-up, .page-curtain, .page-transition-bar {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

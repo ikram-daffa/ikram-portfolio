@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Ikram Daffa Samudra Ghani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="site-navbar sticky top-0 z-40 w-full">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
+          ID
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa S. Ghani</span>
+          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2.5 md:order-2">
+        <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
+        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
+          <span class="slider"></span>
+        </label>
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+          <span class="sr-only">Buka menu navigasi</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="hidden w-full md:block md:w-auto md:order-1" id="navbar-main">
+        <ul class="flex flex-col gap-1 p-3 md:p-0 mt-3 md:flex-row md:items-center md:gap-1 md:mt-0">
+          <li><a href="index.html" class="nav-item-link block" data-i18n="nav_home">Beranda</a></li>
+          <li><a href="about.html" class="nav-item-link block" data-i18n="nav_about">Tentang Saya</a></li>
+          <li><a href="skill.html" class="nav-item-link block" data-i18n="nav_skill">Keahlian</a></li>
+          <li><a href="project.html" class="nav-item-link block" data-i18n="nav_project">Proyek</a></li>
+          <li><a href="education.html" class="nav-item-link block" data-i18n="nav_edu">Pendidikan</a></li>
+          <li><a href="cv.html" class="nav-item-link block" data-i18n="nav_cv">CV</a></li>
+          <li><a href="contact.html" class="nav-item-link active block" aria-current="page" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
+    <div class="mb-10">
+      <span class="badge-pill accent mb-2.5" data-i18n="contact_tag">SALURAN KOMUNIKASI</span>
+      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3" data-i18n="contact_title">
+        Hubungi Saya
+      </h1>
+      <p class="text-base sm:text-lg text-[var(--muted)] max-w-3xl" data-i18n="contact_lead">
+        Silakan kirimkan pesan untuk diskusi proyek pengembangan aplikasi web, kerja sama teknis, atau informasi lebih lanjut melalui saluran resmi di bawah ini.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Contact Info Card -->
+      <div class="lg:col-span-5 tactile-card space-y-5">
+        <div>
+          <span class="badge-pill accent mb-3">Saluran Resmi</span>
+          <h2 class="font-display text-2xl font-bold mb-2">Kontak Langsung</h2>
+          <p class="text-sm text-[var(--muted)] mb-5">
+            Anda dapat menyalin alamat kontak atau mengunjungi profil resmi saya melalui tautan berikut:
+          </p>
+
+          <div class="space-y-3 text-sm">
+            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">GitHub</span>
+                <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="font-semibold hover:underline">github.com/ikram-daffa</a>
+              </div>
+              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka ↗</a>
+            </div>
+
+            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Email Resmi</span>
+                <a href="mailto:eldafdra@gmail.com" class="font-semibold hover:underline">eldafdra@gmail.com</a>
+              </div>
+              <button type="button" class="btn-tactile-sm" data-copy="eldafdra@gmail.com">Salin</button>
+            </div>
+
+            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Telepon / WhatsApp</span>
+                <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="font-semibold hover:underline">+62 851-8312-5418</a>
+              </div>
+              <button type="button" class="btn-tactile-sm" data-copy="085183125418">Salin</button>
+            </div>
+
+            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Instagram</span>
+                <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="font-semibold hover:underline">@el_dafdra</a>
+              </div>
+              <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Buka ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form Frame -->
+      <div class="lg:col-span-7 tactile-frame">
+        <div class="tactile-frame__bar">
+          <div class="frame-dots"><span></span><span></span><span></span></div>
+          <span>Formulir Pengiriman Pesan</span>
+          <span>Bogor, ID</span>
+        </div>
+        <div class="tactile-frame__body">
+          <form id="contactForm" class="space-y-4">
+            <div>
+              <label for="senderName" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Nama Lengkap / Instansi</label>
+              <input type="text" id="senderName" class="form-field" placeholder="Contoh: Budi Santoso — PT Contoh Teknologi" required>
+            </div>
+
+            <div>
+              <label for="senderEmail" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Alamat Email</label>
+              <input type="email" id="senderEmail" class="form-field" placeholder="nama@perusahaan.com" required>
+            </div>
+
+            <div>
+              <label for="senderMsg" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Pesan / Keperluan</label>
+              <textarea id="senderMsg" rows="4" class="form-field" placeholder="Tuliskan detail diskusi proyek pengembangan web atau kerja sama..." required></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <button type="submit" class="btn-tactile-primary">
+                Kirim Pesan via WhatsApp →
+              </button>
+              <button type="button" id="sendMailBtn" class="btn-tactile-secondary">
+                Kirim melalui Email
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa Samudra Ghani · Full-Stack Web Developer
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
+        <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
+        <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>
+        <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

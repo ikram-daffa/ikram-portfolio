@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ikram Daffa Samudra Ghani — Full-Stack Web Developer</title>
+  <meta name="description" content="Portofolio resmi Ikram Daffa Samudra Ghani — Full-Stack Web Developer. React, Next.js, TypeScript, Node.js, Laravel, & Cloud Deployment di Vercel.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================= NAVBAR ======================= -->
+  <nav class="site-navbar sticky top-0 z-40 w-full">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
+          ID
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa S. Ghani</span>
+          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2.5 md:order-2">
+        <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah Bahasa ID/EN">ID</button>
+
+        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
+          <span class="slider"></span>
+        </label>
+
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+          <span class="sr-only">Buka menu navigasi</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="hidden w-full md:block md:w-auto md:order-1" id="navbar-main">
+        <ul class="flex flex-col gap-1 p-3 md:p-0 mt-3 md:flex-row md:items-center md:gap-1 md:mt-0">
+          <li><a href="index.html" class="nav-item-link active block" aria-current="page" data-i18n="nav_home">Beranda</a></li>
+          <li><a href="about.html" class="nav-item-link block" data-i18n="nav_about">Tentang Saya</a></li>
+          <li><a href="skill.html" class="nav-item-link block" data-i18n="nav_skill">Keahlian</a></li>
+          <li><a href="project.html" class="nav-item-link block" data-i18n="nav_project">Proyek</a></li>
+          <li><a href="education.html" class="nav-item-link block" data-i18n="nav_edu">Pendidikan</a></li>
+          <li><a href="cv.html" class="nav-item-link block" data-i18n="nav_cv">CV</a></li>
+          <li><a href="contact.html" class="nav-item-link block" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================= HERO SECTION ======================= -->
+  <main class="flex-1">
+    <section class="max-w-screen-xl mx-auto px-4 sm:px-6 pt-10 pb-14 md:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="badge-pill status">
+              <span class="w-2 h-2 rounded-full bg-current"></span>
+              <span data-i18n="badge_status">Full-Stack Web Developer · Terbuka untuk Kolaborasi Proyek</span>
+            </span>
+            <span class="badge-pill" id="bogorClock">Bogor · --:--:-- WIB</span>
+          </div>
+
+          <p class="font-mono-code text-xs font-semibold tracking-wider uppercase text-[var(--accent)]" data-i18n="hero_eyebrow">
+            PORTOFOLIO PENGEMBANG WEB FULL-STACK
+          </p>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-bold leading-[1.12] tracking-tight">
+            <span data-i18n="hero_title_1">Merancang &amp; membangun</span>
+            <span class="text-highlight-accent" data-i18n="hero_title_hi">aplikasi web modern</span>
+            <span data-i18n="hero_title_2">yang cepat, terstruktur, dan siap produksi.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-[var(--muted)] leading-relaxed max-w-2xl" data-i18n="hero_desc">
+            Saya Ikram Daffa Samudra Ghani, pengembang web yang berfokus pada pembangunan aplikasi web modern menggunakan ekosistem React, Next.js, TypeScript, Node.js, dan Laravel, lengkap dengan integrasi pembayaran digital QRIS, PPOB, serta basis data terdistribusi di Vercel.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="project.html" class="btn-tactile-primary" data-i18n="btn_projects">
+              Eksplorasi Proyek →
+            </a>
+            <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-secondary" data-i18n="btn_github">
+              Profil GitHub ↗
+            </a>
+            <a href="contact.html" class="btn-tactile-secondary" data-i18n="btn_contact">
+              Hubungi Saya
+            </a>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="grid grid-cols-3 gap-3.5 pt-4">
+            <div class="p-4 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] shadow-[3px_3px_0_var(--shadow-color)]">
+              <div class="font-display text-2xl sm:text-3xl font-bold">05+</div>
+              <div class="font-mono-code text-[11px] text-[var(--muted)] mt-0.5" data-i18n="stat_1">Aplikasi Produksi (Vercel)</div>
+            </div>
+            <div class="p-4 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] shadow-[3px_3px_0_var(--shadow-color)]">
+              <div class="font-display text-2xl sm:text-3xl font-bold">12+</div>
+              <div class="font-mono-code text-[11px] text-[var(--muted)] mt-0.5" data-i18n="stat_2">Teknologi Full-Stack</div>
+            </div>
+            <div class="p-4 rounded-xl border-2 border-[var(--border)] bg-[var(--surface)] shadow-[3px_3px_0_var(--shadow-color)]">
+              <div class="font-display text-xl sm:text-2xl font-bold text-[var(--status-green)]" data-i18n="stat_3_val">Aktif</div>
+              <div class="font-mono-code text-[11px] text-[var(--muted)] mt-0.5" data-i18n="stat_3">Repositori GitHub</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Profile Card -->
+        <div class="lg:col-span-5">
+          <aside class="tactile-frame max-w-md mx-auto">
+            <div class="tactile-frame__bar">
+              <div class="frame-dots"><span></span><span></span><span></span></div>
+              <span>github.com/ikram-daffa</span>
+              <span>Bogor, ID</span>
+            </div>
+            <div class="tactile-frame__body space-y-4">
+              <div class="portrait-frame">
+                <img src="fotopp.jpg" alt="Foto Profil Ikram Daffa Samudra Ghani">
+              </div>
+
+              <div class="flex items-start justify-between gap-3 pt-1">
+                <div>
+                  <h2 class="font-display font-bold text-lg leading-snug">Ikram Daffa Samudra Ghani</h2>
+                  <p class="text-xs text-[var(--muted)]">Full-Stack Web Developer · Rekayasa Perangkat Lunak</p>
+                </div>
+                <span class="badge-pill accent shrink-0">@ikram-daffa</span>
+              </div>
+
+              <div class="pt-2 border-t border-[var(--border-soft)] flex flex-wrap gap-1.5">
+                <span class="badge-pill accent">Next.js &amp; React</span>
+                <span class="badge-pill">TypeScript</span>
+                <span class="badge-pill">Node.js &amp; Express</span>
+                <span class="badge-pill">PostgreSQL &amp; Prisma</span>
+                <span class="badge-pill">Laravel 12</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================= FEATURED GITHUB & VERCEL PROJECTS ======================= -->
+    <section class="border-t-2 border-[var(--border)] bg-[var(--surface-subtle)]/55 py-16">
+      <div class="max-w-screen-xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="badge-pill accent mb-2.5" data-i18n="sec_work_tag">PROYEK UNGGULAN GITHUB &amp; VERCEL</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight" data-i18n="sec_work_title">
+              Aplikasi Web yang Telah Dideploy ke Produksi
+            </h2>
+          </div>
+          <a href="project.html" class="btn-tactile-secondary" data-i18n="sec_work_all">Lihat Seluruh Proyek (05) →</a>
+        </div>
+
+        <!-- Featured Grid of Top 4 Live Vercel Projects -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+          <!-- 1. DraPay -->
+          <article class="tactile-frame flex flex-col justify-between">
+            <div>
+              <div class="tactile-frame__bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span>dra-pay.vercel.app</span>
+                <span>Next.js · Prisma</span>
+              </div>
+              <div class="vercel-preview-canvas drapay border-b-2 border-[var(--border)]">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="live-url-chip"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> LIVE ON VERCEL</span>
+                  <span class="font-mono-code text-xs opacity-75">PPOB &amp; TOP-UP</span>
+                </div>
+                <div class="my-4">
+                  <div class="font-display text-3xl font-bold tracking-tight text-white">DraPay</div>
+                  <div class="font-mono-code text-xs text-sky-300 mt-1">https://dra-pay.vercel.app</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Next.js</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">TypeScript</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Prisma ORM</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Digital Payment</span>
+                </div>
+              </div>
+              <div class="p-6 pb-4">
+                <h3 class="font-display text-xl font-bold mb-2" data-i18n="p_drapay_title">
+                  DraPay — Platform PPOB, Top-Up Gim &amp; Pembayaran Digital
+                </h3>
+                <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="p_drapay_desc">
+                  Platform transaksi produk digital, pengisian pulsa, voucher gim, dan pembayaran tagihan terintegrasi yang dibangun menggunakan arsitektur Next.js serta Prisma ORM.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-3">
+              <a href="https://dra-pay.vercel.app" target="_blank" rel="noopener" class="btn-tactile-primary text-xs py-2.5 px-4" data-i18n="btn_live">Buka Live Vercel ↗</a>
+              <a href="https://github.com/ikram-daffa/DraPay" target="_blank" rel="noopener" class="btn-tactile-secondary text-xs py-2.5 px-4" data-i18n="btn_repo">Kode Sumber GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 2. KEBAB SIMPANG -->
+          <article class="tactile-frame flex flex-col justify-between">
+            <div>
+              <div class="tactile-frame__bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span>kebab-simpang.vercel.app</span>
+                <span>Express 5 · PostgreSQL</span>
+              </div>
+              <div class="vercel-preview-canvas kebab border-b-2 border-[var(--border)]">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="live-url-chip"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> LIVE ON VERCEL</span>
+                  <span class="font-mono-code text-xs opacity-75">12 PAGES · QRIS</span>
+                </div>
+                <div class="my-4">
+                  <div class="font-display text-3xl font-bold tracking-tight text-white">KEBAB SIMPANG</div>
+                  <div class="font-mono-code text-xs text-amber-300 mt-1">https://kebab-simpang.vercel.app</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Node.js</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Express 5</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Neon PostgreSQL</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Admin KPI</span>
+                </div>
+              </div>
+              <div class="p-6 pb-4">
+                <h3 class="font-display text-xl font-bold mb-2" data-i18n="p_kebab_title">
+                  KEBAB SIMPANG — Pemesanan Kuliner Online, QRIS &amp; Dashboard Admin
+                </h3>
+                <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="p_kebab_desc">
+                  Aplikasi pemesanan kuliner multi-halaman (12 halaman) dengan keranjang belanja persisten, pembayaran QRIS kode unik 3 digit, pelacakan pesanan real-time 4 tahap, serta panel Admin KPI &amp; ekspor laporan CSV.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-3">
+              <a href="https://kebab-simpang.vercel.app" target="_blank" rel="noopener" class="btn-tactile-primary text-xs py-2.5 px-4" data-i18n="btn_live">Buka Live Vercel ↗</a>
+              <a href="https://github.com/ikram-daffa/kebab-simpang" target="_blank" rel="noopener" class="btn-tactile-secondary text-xs py-2.5 px-4" data-i18n="btn_repo">Kode Sumber GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 3. LuckVault -->
+          <article class="tactile-frame flex flex-col justify-between">
+            <div>
+              <div class="tactile-frame__bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span>luckvault-game.vercel.app</span>
+                <span>QRIS · E-Wallet</span>
+              </div>
+              <div class="vercel-preview-canvas luckvault border-b-2 border-[var(--border)]">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="live-url-chip"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> LIVE ON VERCEL</span>
+                  <span class="font-mono-code text-xs opacity-75">INTERACTIVE WEB</span>
+                </div>
+                <div class="my-4">
+                  <div class="font-display text-3xl font-bold tracking-tight text-white">LuckVault</div>
+                  <div class="font-mono-code text-xs text-emerald-300 mt-1">https://luckvault-game.vercel.app</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code">
+                  <span class="px-2 py-0.5 rounded bg-white/10">Next.js</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">QRIS Top-Up</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Voucher &amp; E-Wallet</span>
+                </div>
+              </div>
+              <div class="p-6 pb-4">
+                <h3 class="font-display text-xl font-bold mb-2" data-i18n="p_luck_title">
+                  LuckVault — Platform Mini-Games Interaktif, QRIS &amp; E-Wallet
+                </h3>
+                <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="p_luck_desc">
+                  Platform aplikasi web interaktif yang dilengkapi fitur pengisian saldo menggunakan QRIS, penukaran voucher pulsa dan dompet digital, serta manajemen riwayat transaksi pengguna.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-3">
+              <a href="https://luckvault-game.vercel.app" target="_blank" rel="noopener" class="btn-tactile-primary text-xs py-2.5 px-4" data-i18n="btn_live">Buka Live Vercel ↗</a>
+              <a href="https://github.com/ikram-daffa/luckvault-game" target="_blank" rel="noopener" class="btn-tactile-secondary text-xs py-2.5 px-4" data-i18n="btn_repo">Kode Sumber GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- 4. WELDPRO -->
+          <article class="tactile-frame flex flex-col justify-between">
+            <div>
+              <div class="tactile-frame__bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span>bengkellas.vercel.app</span>
+                <span>Tailwind CSS · UI</span>
+              </div>
+              <div class="vercel-preview-canvas weldpro border-b-2 border-[var(--border)]">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="live-url-chip"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> LIVE ON VERCEL</span>
+                  <span class="font-mono-code text-xs opacity-75">COMPANY PROFILE</span>
+                </div>
+                <div class="my-4">
+                  <div class="font-display text-3xl font-bold tracking-tight text-white">WELDPRO</div>
+                  <div class="font-mono-code text-xs text-orange-300 mt-1">https://bengkellas.vercel.app</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code">
+                  <span class="px-2 py-0.5 rounded bg-white/10">HTML5</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">Tailwind CSS</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10">JavaScript</span>
+                </div>
+              </div>
+              <div class="p-6 pb-4">
+                <h3 class="font-display text-xl font-bold mb-2" data-i18n="p_weld_title">
+                  WELDPRO — Company Profile &amp; Katalog Portofolio Bengkel Las
+                </h3>
+                <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="p_weld_desc">
+                  Situs web profil perusahaan dan katalog layanan fabrikasi besi profesional dengan tata letak responsif, galeri dokumentasi proyek dinamis, serta integrasi konsultasi pelanggan.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-3">
+              <a href="https://bengkellas.vercel.app" target="_blank" rel="noopener" class="btn-tactile-primary text-xs py-2.5 px-4" data-i18n="btn_live">Buka Live Vercel ↗</a>
+              <a href="https://github.com/ikram-daffa/bengkellas" target="_blank" rel="noopener" class="btn-tactile-secondary text-xs py-2.5 px-4" data-i18n="btn_repo">Kode Sumber GitHub ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8">
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa Samudra Ghani · Full-Stack Web Developer
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
+        <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
+        <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>
+        <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

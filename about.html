@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Saya — Ikram Daffa Samudra Ghani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="site-navbar sticky top-0 z-40 w-full">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
+          ID
+        </span>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa S. Ghani</span>
+          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-2.5 md:order-2">
+        <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
+        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
+          <span class="slider"></span>
+        </label>
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+          <span class="sr-only">Buka menu navigasi</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="hidden w-full md:block md:w-auto md:order-1" id="navbar-main">
+        <ul class="flex flex-col gap-1 p-3 md:p-0 mt-3 md:flex-row md:items-center md:gap-1 md:mt-0">
+          <li><a href="index.html" class="nav-item-link block" data-i18n="nav_home">Beranda</a></li>
+          <li><a href="about.html" class="nav-item-link active block" aria-current="page" data-i18n="nav_about">Tentang Saya</a></li>
+          <li><a href="skill.html" class="nav-item-link block" data-i18n="nav_skill">Keahlian</a></li>
+          <li><a href="project.html" class="nav-item-link block" data-i18n="nav_project">Proyek</a></li>
+          <li><a href="education.html" class="nav-item-link block" data-i18n="nav_edu">Pendidikan</a></li>
+          <li><a href="cv.html" class="nav-item-link block" data-i18n="nav_cv">CV</a></li>
+          <li><a href="contact.html" class="nav-item-link block" data-i18n="nav_contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
+    <div class="mb-10">
+      <span class="badge-pill accent mb-2.5" data-i18n="about_tag">PROFIL PENGEMBANG</span>
+      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3" data-i18n="about_title">
+        Tentang Ikram Daffa Samudra Ghani
+      </h1>
+      <p class="text-base sm:text-lg text-[var(--muted)] max-w-3xl" data-i18n="about_lead">
+        Pengembang web Full-Stack dan siswa Rekayasa Perangkat Lunak (RPL) di SMK Bina Mandiri Multimedia, Bogor, yang berfokus pada pengembangan aplikasi web siap produksi.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Column: Biodata -->
+      <div class="lg:col-span-5 tactile-frame">
+        <div class="tactile-frame__bar">
+          <div class="frame-dots"><span></span><span></span><span></span></div>
+          <span>Identitas Pengembang</span>
+          <span>Bogor, Jawa Barat</span>
+        </div>
+        <div class="tactile-frame__body space-y-4">
+          <div class="portrait-frame">
+            <img src="fotopp.jpg" alt="Ikram Daffa Samudra Ghani">
+          </div>
+
+          <div class="space-y-2.5 text-sm pt-2">
+            <div class="p-3 rounded-lg border border-[var(--border-soft)] bg-[var(--surface-subtle)]">
+              <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Nama Lengkap</span>
+              <strong class="font-semibold">Ikram Daffa Samudra Ghani</strong>
+            </div>
+            <div class="p-3 rounded-lg border border-[var(--border-soft)] bg-[var(--surface-subtle)]">
+              <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Spesialisasi</span>
+              <strong class="font-semibold">Full-Stack Web Development &amp; UI/UX</strong>
+            </div>
+            <div class="p-3 rounded-lg border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">GitHub</span>
+                <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="font-semibold hover:underline">github.com/ikram-daffa</a>
+              </div>
+              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka ↗</a>
+            </div>
+            <div class="p-3 rounded-lg border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+              <div>
+                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Alamat Email</span>
+                <strong class="font-semibold">eldafdra@gmail.com</strong>
+              </div>
+              <button type="button" class="btn-tactile-sm" data-copy="eldafdra@gmail.com">Salin</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Narrative & Accordion -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="tactile-card space-y-3">
+          <span class="badge-pill accent w-fit">Fokus Rekayasa</span>
+          <h2 class="font-display text-2xl font-bold">Arsitektur Web Modern &amp; Sistem Pembayaran Digital</h2>
+          <p class="text-[var(--muted)] leading-relaxed">
+            Saya berfokus merancang serta membangun aplikasi web yang menggabungkan antarmuka pengguna yang intuitif dengan arsitektur backend yang tangguh. Pengalaman pengembangan saya mencakup pembuatan platform transaksi digital PPOB, sistem pemesanan multi-halaman dengan pembayaran QRIS otomatis, hingga dashboard analitik admin secara real-time.
+          </p>
+          <p class="text-[var(--muted)] leading-relaxed">
+            Dalam setiap proyek, saya mengutamakan kerapian struktur kode menggunakan <strong>React, Next.js, TypeScript, Node.js/Express, dan Laravel</strong>, pengelolaan basis data relasional (PostgreSQL, Prisma, MySQL), serta proses deployment terukur di <strong>Vercel</strong>.
+          </p>
+        </div>
+
+        <!-- Accordion Spesialisasi -->
+        <div class="tactile-frame">
+          <div class="tactile-frame__bar">
+            <span>Bidang Fokus &amp; Pendekatan Teknis</span>
+            <span>01 — 03</span>
+          </div>
+          <div id="accordion-focus" data-accordion="collapse">
+            <h2 id="acc-heading-1">
+              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border-soft)]" data-accordion-target="#acc-body-1" aria-expanded="true" aria-controls="acc-body-1">
+                <span>01. Pengembangan Aplikasi Full-Stack &amp; Cloud</span>
+                <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                </svg>
+              </button>
+            </h2>
+            <div id="acc-body-1" class="border-b border-[var(--border-soft)]" aria-labelledby="acc-heading-1">
+              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed">
+                Membangun aplikasi web ujung-ke-ujung menggunakan <strong>Next.js, React, Node.js/Express, serta Laravel</strong> yang terhubung dengan basis data PostgreSQL (Neon), Prisma ORM, MySQL, dan Upstash Redis.
+              </div>
+            </div>
+
+            <h2 id="acc-heading-2">
+              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border-soft)]" data-accordion-target="#acc-body-2" aria-expanded="false" aria-controls="acc-body-2">
+                <span>02. Integrasi QRIS, PPOB &amp; Dashboard Operasional</span>
+                <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                </svg>
+              </button>
+            </h2>
+            <div id="acc-body-2" class="hidden border-b border-[var(--border-soft)]" aria-labelledby="acc-heading-2">
+              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed">
+                Berpengalaman merancang alur pembayaran QRIS dengan nominal kode unik, pelacakan status transaksi multi-tahap, manajemen saldo dompet digital, serta ekspor laporan transaksi bagi administrator.
+              </div>
+            </div>
+
+            <h2 id="acc-heading-3">
+              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left" data-accordion-target="#acc-body-3" aria-expanded="false" aria-controls="acc-body-3">
+                <span>03. Eksplorasi Kode Sumber &amp; Kolaborasi</span>
+                <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                </svg>
+              </button>
+            </h2>
+            <div id="acc-body-3" class="hidden border-t border-[var(--border-soft)]" aria-labelledby="acc-heading-3">
+              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed space-y-3">
+                <p>Seluruh proyek publik saya terdokumentasi di GitHub dan dapat diuji secara langsung melalui tautan produksi Vercel.</p>
+                <div class="flex flex-wrap gap-3">
+                  <a href="project.html" class="btn-tactile-sm active-filter">Lihat Proyek Live</a>
+                  <a href="contact.html" class="btn-tactile-sm">Hubungi Saya →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
+    <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa Samudra Ghani · Full-Stack Web Developer
+      </div>
+      <div class="flex flex-wrap gap-2.5">
+        <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
+        <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
+        <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>
+        <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
