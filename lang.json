@@ -1,8 +1,6 @@
 {
-  "owner": "Ikram Daffa Samudra Ghani",
-  "school": "SMK Bina Mandiri Multimedia",
-  "major": "Rekayasa Perangkat Lunak",
+  "owner": "Ikram Daffa",
+  "role": "Full-Stack Web Developer",
   "location": "Bogor, Indonesia",
-  "supported_languages": ["id", "en"],
-  "note": "Primary dictionary is embedded in script.js so file:// local browsing works without CORS errors."
+  "supported_languages": ["id", "en"]
 }
