@@ -14,16 +14,16 @@
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="brand-monogram">ID</span>
-        <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3 sm:py-3.5">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="brand-monogram shrink-0">ID</span>
+        <div class="leading-tight min-w-0">
+          <span class="block font-display font-bold text-base sm:text-lg truncate">Ikram Daffa</span>
+          <span class="hidden sm:block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-2.5 md:order-2">
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
         <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
           <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
@@ -55,8 +55,8 @@
     </div>
   </nav>
 
-  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-10 space-y-3">
+  <main class="flex-1 w-full min-w-0 max-w-screen-xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div class="mb-8 sm:mb-10 space-y-3">
       <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="contact_title">
         Saluran Komunikasi Resmi
       </h1>
@@ -120,7 +120,7 @@
           <form id="contactForm" class="space-y-4">
             <div>
               <label for="senderName" class="block text-xs font-semibold text-[var(--muted)] mb-1.5" data-i18n="contact_lbl_sender">Nama Lengkap / Instansi</label>
-              <input type="text" id="senderName" class="form-field" placeholder="Contoh: Budi Santoso — PT Contoh Teknologi" data-i18n-placeholder="contact_ph_sender" required>
+              <input type="text" id="senderName" class="form-field" placeholder="Contoh: Budi Santoso / PT Teknologi" data-i18n-placeholder="contact_ph_sender" required>
             </div>
 
             <div>
@@ -133,12 +133,12 @@
               <textarea id="senderMsg" rows="4" class="form-field" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." data-i18n-placeholder="contact_ph_msg" required></textarea>
             </div>
 
-            <div class="flex flex-wrap items-center gap-3.5 pt-2">
-              <button type="submit" class="btn-tactile-primary">
+            <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3.5 pt-2">
+              <button type="submit" class="btn-tactile-primary w-full sm:w-auto">
                 <span data-i18n="contact_btn_wa">Kirim Pesan via WhatsApp</span>
                 <svg class="icon-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </button>
-              <button type="button" id="sendMailBtn" class="btn-tactile-secondary">
+              <button type="button" id="sendMailBtn" class="btn-tactile-secondary w-full sm:w-auto">
                 <span data-i18n="contact_btn_mail">Kirim melalui Email</span>
               </button>
             </div>
@@ -153,7 +153,7 @@
       <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
         © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
-      <div class="flex flex-wrap gap-2.5">
+      <div class="flex flex-wrap justify-center sm:justify-end gap-2 sm:gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
         <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
         <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>

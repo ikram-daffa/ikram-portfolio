@@ -133,17 +133,17 @@ body {
 }
 
 h1 {
-  font-size: clamp(2.15rem, 4.2vw, 3.45rem);
-  line-height: 1.1;
+  font-size: clamp(1.85rem, 4.2vw, 3.45rem);
+  line-height: 1.12;
 }
 
 h2 {
-  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
-  line-height: 1.2;
+  font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+  line-height: 1.22;
 }
 
 h3 {
-  font-size: 1.25rem;
+  font-size: clamp(1.12rem, 2vw, 1.25rem);
   line-height: 1.3;
 }
 
@@ -399,18 +399,19 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   padding: 10px 16px;
   background-color: var(--surface-subtle);
   border-bottom: 1px solid var(--border);
   font-size: 0.8125rem;
   color: var(--muted);
+  min-width: 0;
 }
 
 .viewport-domain {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 500;
@@ -419,6 +420,15 @@ h3 {
   border-radius: 6px;
   background-color: var(--surface);
   border: 1px solid var(--border);
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.viewport-domain svg {
+  flex-shrink: 0;
 }
 
 .tactile-frame__body {
@@ -733,6 +743,88 @@ body.is-leaving main {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (max-width: 1023px) {
+  .project-shot-wrap.side-split {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 639px) {
+  .brand-monogram {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    font-size: 0.85rem;
+  }
+
+  #navbar-main > ul {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow-card);
+    padding: 0.5rem;
+    margin-top: 0.65rem;
+  }
+
+  .nav-item-link {
+    padding: 10px 13px;
+    font-size: 0.92rem;
+  }
+
+  .tactile-card {
+    padding: 1.25rem;
+    border-radius: 14px;
+  }
+
+  .tactile-frame {
+    border-radius: 14px;
+  }
+
+  .tactile-frame__bar {
+    padding: 9px 12px;
+    font-size: 0.76rem;
+  }
+
+  .tactile-frame__body {
+    padding: 16px;
+  }
+
+  .viewport-domain {
+    font-size: 0.73rem;
+    padding: 3px 8px;
+  }
+
+  .btn-tactile-primary,
+  .btn-tactile-secondary {
+    padding: 11px 13px;
+    font-size: 0.82rem;
+    gap: 6px;
+    white-space: nowrap;
+  }
+
+  .shot-zoom-trigger {
+    right: 9px;
+    bottom: 9px;
+    padding: 6px 10px;
+    font-size: 0.73rem;
+  }
+
+  /* Prevent iOS Safari auto-zoom on input focus */
+  .form-field {
+    font-size: 1rem;
+    padding: 11px 13px;
+  }
+
+  .sys-toast {
+    left: 16px;
+    right: 16px;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    text-align: center;
   }
 }
 

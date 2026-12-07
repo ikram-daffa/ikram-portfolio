@@ -14,16 +14,16 @@
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="brand-monogram">ID</span>
-        <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3 sm:py-3.5">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="brand-monogram shrink-0">ID</span>
+        <div class="leading-tight min-w-0">
+          <span class="block font-display font-bold text-base sm:text-lg truncate">Ikram Daffa</span>
+          <span class="hidden sm:block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-2.5 md:order-2">
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
         <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
           <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
@@ -55,8 +55,8 @@
     </div>
   </nav>
 
-  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-8 space-y-3">
+  <main class="flex-1 w-full min-w-0 max-w-screen-xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div class="mb-7 sm:mb-8 space-y-3">
       <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="skill_title">
         Spesialisasi Teknis &amp; Perangkat Pengembangan
       </h1>
@@ -66,20 +66,20 @@
     </div>
 
     <!-- FLOWBITE INTERACTIVE TABS -->
-    <div class="mb-8 border-b border-[var(--border)] pb-4">
-      <ul class="flex flex-wrap gap-2.5" id="skill-tabs" data-tabs-toggle="#skill-tab-content" role="tablist">
-        <li role="presentation">
-          <button class="btn-tactile-sm" id="frontend-tab" data-tabs-target="#frontend-panel" type="button" role="tab" aria-controls="frontend-panel" aria-selected="true" data-i18n="skill_tab_1">
+    <div class="mb-7 sm:mb-8 border-b border-[var(--border)] pb-4">
+      <ul class="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-2.5" id="skill-tabs" data-tabs-toggle="#skill-tab-content" role="tablist">
+        <li role="presentation" class="w-full sm:w-auto">
+          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="frontend-tab" data-tabs-target="#frontend-panel" type="button" role="tab" aria-controls="frontend-panel" aria-selected="true" data-i18n="skill_tab_1">
             Frontend &amp; Antarmuka Modern
           </button>
         </li>
-        <li role="presentation">
-          <button class="btn-tactile-sm" id="backend-tab" data-tabs-target="#backend-panel" type="button" role="tab" aria-controls="backend-panel" aria-selected="false" data-i18n="skill_tab_2">
+        <li role="presentation" class="w-full sm:w-auto">
+          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="backend-tab" data-tabs-target="#backend-panel" type="button" role="tab" aria-controls="backend-panel" aria-selected="false" data-i18n="skill_tab_2">
             Backend, ORM &amp; Basis Data
           </button>
         </li>
-        <li role="presentation">
-          <button class="btn-tactile-sm" id="cloud-tab" data-tabs-target="#cloud-panel" type="button" role="tab" aria-controls="cloud-panel" aria-selected="false" data-i18n="skill_tab_3">
+        <li role="presentation" class="w-full sm:w-auto">
+          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="cloud-tab" data-tabs-target="#cloud-panel" type="button" role="tab" aria-controls="cloud-panel" aria-selected="false" data-i18n="skill_tab_3">
             Cloud, Pembayaran &amp; Ekosistem Kerja
           </button>
         </li>
@@ -197,7 +197,7 @@
       <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
         © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
-      <div class="flex flex-wrap gap-2.5">
+      <div class="flex flex-wrap justify-center sm:justify-end gap-2 sm:gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
         <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
         <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>

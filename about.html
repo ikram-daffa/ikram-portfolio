@@ -14,16 +14,16 @@
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="brand-monogram">ID</span>
-        <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3 sm:py-3.5">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="brand-monogram shrink-0">ID</span>
+        <div class="leading-tight min-w-0">
+          <span class="block font-display font-bold text-base sm:text-lg truncate">Ikram Daffa</span>
+          <span class="hidden sm:block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-2.5 md:order-2">
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
         <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
           <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
@@ -55,8 +55,8 @@
     </div>
   </nav>
 
-  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-10 space-y-3">
+  <main class="flex-1 w-full min-w-0 max-w-screen-xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div class="mb-8 sm:mb-10 space-y-3">
       <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="about_title">
         Tentang Ikram Daffa
       </h1>
@@ -120,11 +120,11 @@
         <div class="tactile-frame">
           <div class="tactile-frame__bar">
             <span data-i18n="about_acc_bar_l">Bidang Fokus &amp; Pendekatan Teknis</span>
-            <span data-i18n="about_acc_bar_r">Arsitektur Sistem</span>
+            <span class="hidden sm:inline" data-i18n="about_acc_bar_r">Arsitektur Sistem</span>
           </div>
           <div id="accordion-focus" data-accordion="collapse">
             <h2 id="acc-heading-1">
-              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-1" aria-expanded="true" aria-controls="acc-body-1">
+              <button type="button" class="flex items-center justify-between gap-3 w-full p-4 sm:p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-1" aria-expanded="true" aria-controls="acc-body-1">
                 <span data-i18n="about_acc_1_q">Pengembangan Aplikasi Full-Stack &amp; Cloud</span>
                 <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
@@ -132,13 +132,13 @@
               </button>
             </h2>
             <div id="acc-body-1" class="border-b border-[var(--border)]" aria-labelledby="acc-heading-1">
-              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n-html="about_acc_1_a_html">
+              <div class="p-4 sm:p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n-html="about_acc_1_a_html">
                 Merancang arsitektur aplikasi ujung-ke-ujung dengan <strong>Next.js, React, Node.js/Express, serta Laravel</strong> yang terhubung pada basis data PostgreSQL (Neon), Prisma ORM, MySQL, dan Upstash Redis.
               </div>
             </div>
 
             <h2 id="acc-heading-2">
-              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-2" aria-expanded="false" aria-controls="acc-body-2">
+              <button type="button" class="flex items-center justify-between gap-3 w-full p-4 sm:p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-2" aria-expanded="false" aria-controls="acc-body-2">
                 <span data-i18n="about_acc_2_q">Integrasi QRIS, PPOB &amp; Dashboard Operasional</span>
                 <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
@@ -146,13 +146,13 @@
               </button>
             </h2>
             <div id="acc-body-2" class="hidden border-b border-[var(--border)]" aria-labelledby="acc-heading-2">
-              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n="about_acc_2_a">
+              <div class="p-4 sm:p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n="about_acc_2_a">
                 Mengimplementasikan alur pembayaran QRIS dengan verifikasi nominal unik, pelacakan status transaksi multi-tahap, pengelolaan dompet digital, serta ekspor laporan penjualan terstruktur.
               </div>
             </div>
 
             <h2 id="acc-heading-3">
-              <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left" data-accordion-target="#acc-body-3" aria-expanded="false" aria-controls="acc-body-3">
+              <button type="button" class="flex items-center justify-between gap-3 w-full p-4 sm:p-5 font-display font-bold text-left" data-accordion-target="#acc-body-3" aria-expanded="false" aria-controls="acc-body-3">
                 <span data-i18n="about_acc_3_q">Dokumentasi Repositori &amp; Akses Produksi</span>
                 <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
@@ -160,7 +160,7 @@
               </button>
             </h2>
             <div id="acc-body-3" class="hidden border-t border-[var(--border)]" aria-labelledby="acc-heading-3">
-              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed space-y-3">
+              <div class="p-4 sm:p-5 text-sm text-[var(--muted)] leading-relaxed space-y-3">
                 <p data-i18n="about_acc_3_a">Seluruh proyek utama terdokumentasi di GitHub dan telah di-deploy ke lingkungan produksi Vercel sehingga dapat diuji kapan saja.</p>
                 <div class="flex flex-wrap gap-3">
                   <a href="project.html" class="btn-tactile-sm active-filter" data-i18n="about_btn_live_proj">Lihat Proyek Live</a>
@@ -179,7 +179,7 @@
       <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
         © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
-      <div class="flex flex-wrap gap-2.5">
+      <div class="flex flex-wrap justify-center sm:justify-end gap-2 sm:gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
         <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
         <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>

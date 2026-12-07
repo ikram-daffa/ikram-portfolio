@@ -14,16 +14,16 @@
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="brand-monogram">ID</span>
-        <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3 sm:py-3.5">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <span class="brand-monogram shrink-0">ID</span>
+        <div class="leading-tight min-w-0">
+          <span class="block font-display font-bold text-base sm:text-lg truncate">Ikram Daffa</span>
+          <span class="hidden sm:block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-2.5 md:order-2">
+      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
         <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
           <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
@@ -55,9 +55,9 @@
     </div>
   </nav>
 
-  <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
+  <main class="flex-1 w-full min-w-0 max-w-screen-xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
     <!-- PAGE HEADER & ACTIONS -->
-    <div class="flex flex-wrap items-end justify-between gap-6 mb-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 sm:gap-6 mb-7 sm:mb-8">
       <div class="space-y-3">
         <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="cv_title">
           Curriculum Vitae
@@ -67,12 +67,12 @@
         </p>
       </div>
 
-      <div class="flex flex-wrap items-center gap-3">
-        <a href="cv.pdf" data-cv-pdf download class="btn-tactile-primary">
+      <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+        <a href="cv.pdf" data-cv-pdf download class="btn-tactile-primary w-full sm:w-auto">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
           <span data-i18n="cv_btn_dl">Unduh CV (PDF)</span>
         </a>
-        <a href="cv.pdf" data-cv-pdf target="_blank" rel="noopener" class="btn-tactile-secondary">
+        <a href="cv.pdf" data-cv-pdf target="_blank" rel="noopener" class="btn-tactile-secondary w-full sm:w-auto">
           <span data-i18n="cv_btn_open">Buka PDF Penuh</span>
           <svg class="icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
         </a>
@@ -80,15 +80,15 @@
     </div>
 
     <!-- VIEW SWITCHER TABS (Flowbite Tabs) -->
-    <div class="mb-7 border-b border-[var(--border)] pb-4">
-      <ul class="flex flex-wrap gap-2.5" id="cv-tabs" data-tabs-toggle="#cv-tab-content" role="tablist">
-        <li role="presentation">
-          <button class="btn-tactile-sm" id="digital-cv-tab" data-tabs-target="#digital-cv-panel" type="button" role="tab" aria-controls="digital-cv-panel" aria-selected="true" data-i18n="cv_tab_digital">
+    <div class="mb-6 sm:mb-7 border-b border-[var(--border)] pb-4">
+      <ul class="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-2.5" id="cv-tabs" data-tabs-toggle="#cv-tab-content" role="tablist">
+        <li role="presentation" class="w-full sm:w-auto">
+          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="digital-cv-tab" data-tabs-target="#digital-cv-panel" type="button" role="tab" aria-controls="digital-cv-panel" aria-selected="true" data-i18n="cv_tab_digital">
             Lembar CV Formal
           </button>
         </li>
-        <li role="presentation">
-          <button class="btn-tactile-sm" id="pdf-cv-tab" data-tabs-target="#pdf-cv-panel" type="button" role="tab" aria-controls="pdf-cv-panel" aria-selected="false" data-i18n="cv_tab_pdf">
+        <li role="presentation" class="w-full sm:w-auto">
+          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="pdf-cv-tab" data-tabs-target="#pdf-cv-panel" type="button" role="tab" aria-controls="pdf-cv-panel" aria-selected="false" data-i18n="cv_tab_pdf">
             Pratinjau Dokumen PDF (A4)
           </button>
         </li>
@@ -98,28 +98,30 @@
     <div id="cv-tab-content">
       <!-- TAB 1: FORMAL MONOCHROME EXECUTIVE / ATS RESUME SHEET -->
       <div class="hidden" id="digital-cv-panel" role="tabpanel" aria-labelledby="digital-cv-tab">
-        <article class="max-w-4xl mx-auto bg-white text-[#111111] dark:bg-[#141418] dark:text-[#f2f2f4] border border-[#d4d4d8] dark:border-[#2e2e36] rounded-lg px-6 py-8 sm:px-12 sm:py-11 shadow-sm space-y-6">
+        <article class="max-w-4xl mx-auto bg-white text-[#111111] dark:bg-[#141418] dark:text-[#f2f2f4] border border-[#d4d4d8] dark:border-[#2e2e36] rounded-lg px-5 py-6 sm:px-12 sm:py-11 shadow-sm space-y-5 sm:space-y-6">
 
           <!-- Centered Classic Formal Header -->
           <header class="text-center pb-5 border-b-[1.5px] border-[#111111] dark:border-[#e4e4e7] space-y-1.5">
-            <h2 class="text-2xl sm:text-[1.75rem] font-bold tracking-wide uppercase">
+            <h2 class="text-xl sm:text-[1.75rem] font-bold tracking-wide uppercase leading-tight">
               IKRAM DAFFA SAMUDRA GHANI
             </h2>
             <p class="text-sm sm:text-base font-medium text-[#333333] dark:text-[#d4d4d8]" data-i18n="cv_doc_role">
               Full-Stack Web Developer
             </p>
-            <div class="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 pt-1 text-xs sm:text-[13px] text-[#333333] dark:text-[#c8c8d0]">
-              <span data-i18n="loc_bogor_id">Bogor, Indonesia</span>
-              <span aria-hidden="true">·</span>
-              <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="underline underline-offset-2">+62 851-8312-5418</a>
-              <span aria-hidden="true">·</span>
+            <div class="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-y-1 sm:gap-x-2.5 pt-1 text-xs sm:text-[13px] text-[#333333] dark:text-[#c8c8d0]">
+              <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5">
+                <span data-i18n="loc_bogor_id">Bogor, Indonesia</span>
+                <span aria-hidden="true">·</span>
+                <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="underline underline-offset-2">+62 851-8312-5418</a>
+              </div>
+              <span class="hidden sm:inline" aria-hidden="true">·</span>
               <a href="mailto:eldafdra@gmail.com" class="underline underline-offset-2">eldafdra@gmail.com</a>
-              <span aria-hidden="true">·</span>
+              <span class="hidden sm:inline" aria-hidden="true">·</span>
               <span>
                 <span data-i18n="cv_doc_portfolio_lbl">Portofolio:</span>
                 <a href="https://portofolioikram.vercel.app" target="_blank" rel="noopener" class="underline underline-offset-2">portofolioikram.vercel.app</a>
               </span>
-              <span aria-hidden="true">·</span>
+              <span class="hidden sm:inline" aria-hidden="true">·</span>
               <span>
                 GitHub:
                 <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="underline underline-offset-2">github.com/ikram-daffa</a>
@@ -227,23 +229,23 @@
             </h3>
             <div class="space-y-2 text-sm text-[#222222] dark:text-[#d8d8df]">
               <div>
-                <div class="flex flex-wrap justify-between items-baseline gap-2">
+                <div class="flex justify-between items-baseline gap-3">
                   <strong class="font-bold">SMK Bina Mandiri Multimedia — Bogor</strong>
-                  <span class="text-xs sm:text-[13px]" data-i18n="cv_edu_smk_yr">2025 – Sekarang</span>
+                  <span class="text-xs sm:text-[13px] whitespace-nowrap shrink-0" data-i18n="cv_edu_smk_yr">2025 – Sekarang</span>
                 </div>
                 <p class="text-xs sm:text-[13px] text-[#444444] dark:text-[#b8b8c2]" data-i18n="cv_edu_smk_sub">Kompetensi Keahlian: Rekayasa Perangkat Lunak (RPL)</p>
               </div>
-              <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <div class="flex justify-between items-baseline gap-3">
                 <span class="font-medium">SMPIT Darul Muqorrobin — Bogor</span>
-                <span class="text-xs sm:text-[13px]">2024</span>
+                <span class="text-xs sm:text-[13px] whitespace-nowrap shrink-0">2024</span>
               </div>
-              <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <div class="flex justify-between items-baseline gap-3">
                 <span class="font-medium">MTS Darunnajah 2 Cipining — Bogor</span>
-                <span class="text-xs sm:text-[13px]">2022 – 2023</span>
+                <span class="text-xs sm:text-[13px] whitespace-nowrap shrink-0">2022 – 2023</span>
               </div>
-              <div class="flex flex-wrap justify-between items-baseline gap-2">
+              <div class="flex justify-between items-baseline gap-3">
                 <span class="font-medium">SDIT Tunas Islam Global</span>
-                <span class="text-xs sm:text-[13px]">2015 – 2021</span>
+                <span class="text-xs sm:text-[13px] whitespace-nowrap shrink-0">2015 – 2021</span>
               </div>
             </div>
           </section>
@@ -256,9 +258,9 @@
         <div class="tactile-frame max-w-4xl mx-auto">
           <div class="tactile-frame__bar">
             <span class="viewport-domain" id="cvPdfFilename">cv.pdf</span>
-            <span data-i18n="cv_pdf_bar_r">Dokumen Cetak A4 (1 Halaman)</span>
+            <span class="truncate" data-i18n="cv_pdf_bar_r">Dokumen Cetak A4 (1 Halaman)</span>
           </div>
-          <div class="h-[840px] bg-white">
+          <div class="h-[480px] sm:h-[840px] bg-white">
             <iframe src="cv.pdf" data-cv-pdf title="Curriculum Vitae — Ikram Daffa Samudra Ghani" class="w-full h-full border-0"></iframe>
           </div>
         </div>
@@ -271,7 +273,7 @@
       <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
         © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
-      <div class="flex flex-wrap gap-2.5">
+      <div class="flex flex-wrap justify-center sm:justify-end gap-2 sm:gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
         <a href="mailto:eldafdra@gmail.com" class="btn-tactile-sm">Email</a>
         <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="btn-tactile-sm">WhatsApp</a>
