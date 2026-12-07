@@ -2,7 +2,7 @@
 
 Portofolio web resmi **Ikram Daffa** yang menampilkan profil pengembang, keahlian teknis *Full-Stack*, riwayat pendidikan, dokumen Curriculum Vitae, serta daftar aplikasi produksi yang telah di-deploy di Vercel.
 
-- **Website Live:** https://ikram-portfolio-six.vercel.app
+- **Website Live:** https://portofolioikram.vercel.app
 - **GitHub:** https://github.com/ikram-daffa
 
 ## Fitur Utama
