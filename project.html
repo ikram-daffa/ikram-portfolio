@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Proyek GitHub &amp; Vercel — Ikram Daffa</title>
+  <title>Portofolio Proyek — Ikram Daffa</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class' };
   </script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page-title="page_title_project">
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
@@ -19,14 +19,14 @@
         <span class="brand-monogram">ID</span>
         <div class="leading-tight">
           <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
-        <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
-        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+        <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
+        <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
           <span class="slider">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
@@ -34,7 +34,7 @@
           </span>
         </label>
         <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
-          <span class="sr-only">Buka menu navigasi</span>
+          <span class="sr-only" data-i18n="sr_menu">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
@@ -66,16 +66,16 @@
         </p>
       </div>
       <a href="https://github.com/ikram-daffa?tab=repositories" target="_blank" rel="noopener" class="btn-tactile-secondary">
-        <span>Semua Repositori GitHub</span>
+        <span data-i18n="proj_all_github">Semua Repositori GitHub</span>
         <svg class="icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
       </a>
     </div>
 
     <!-- Category Filters -->
     <div class="flex flex-wrap gap-2.5 mb-10">
-      <button type="button" class="btn-tactile-sm active-filter" data-filter="all">Seluruh Proyek (5)</button>
-      <button type="button" class="btn-tactile-sm" data-filter="payment">Platform Pembayaran, QRIS &amp; PPOB (3)</button>
-      <button type="button" class="btn-tactile-sm" data-filter="web">Company Profile &amp; Sistem Inventaris (2)</button>
+      <button type="button" class="btn-tactile-sm active-filter" data-filter="all" data-i18n="proj_filter_all">Seluruh Proyek (5)</button>
+      <button type="button" class="btn-tactile-sm" data-filter="payment" data-i18n="proj_filter_pay">Platform Pembayaran, QRIS &amp; PPOB (3)</button>
+      <button type="button" class="btn-tactile-sm" data-filter="web" data-i18n="proj_filter_web">Profil Perusahaan &amp; Sistem Inventaris (2)</button>
     </div>
 
     <div class="space-y-8">
@@ -92,11 +92,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r border-[var(--border)] min-w-0">
             <div class="project-shot-wrap side-split">
-              <img src="assets/projects/drapay.png" alt="Tangkapan layar aplikasi DraPay">
+              <img src="assets/projects/drapay.png" alt="DraPay">
               <button type="button" class="shot-zoom-trigger"
                 data-modal-target="preview-modal" data-modal-toggle="preview-modal"
                 data-preview-src="assets/projects/drapay.png"
-                data-preview-title="DraPay — Platform PPOB & Pembayaran Digital"
+                data-preview-key="p_drapay_title"
                 data-preview-live="https://dra-pay.vercel.app"
                 data-preview-repo="https://github.com/ikram-daffa/DraPay">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
@@ -115,7 +115,7 @@
                 <span class="badge-pill">QRIS</span>
               </div>
               <h2 class="font-display text-2xl font-bold" data-i18n="p_drapay_title">
-                DraPay — Platform PPOB, Top-Up Gim &amp; Pembayaran Digital
+                DraPay: Platform PPOB, Top-Up Gim &amp; Pembayaran Digital
               </h2>
               <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="p_drapay_desc">
                 Platform layanan transaksi digital, pengisian pulsa, paket data, token PLN, dan voucher gim otomatis 24 jam berbasis Next.js serta Prisma ORM dengan pembayaran QRIS.
@@ -147,11 +147,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r border-[var(--border)] min-w-0">
             <div class="project-shot-wrap side-split">
-              <img src="assets/projects/kebab-simpang.png" alt="Tangkapan layar aplikasi Kebab Simpang" loading="lazy">
+              <img src="assets/projects/kebab-simpang.png" alt="KEBAB SIMPANG" loading="lazy">
               <button type="button" class="shot-zoom-trigger"
                 data-modal-target="preview-modal" data-modal-toggle="preview-modal"
                 data-preview-src="assets/projects/kebab-simpang.png"
-                data-preview-title="KEBAB SIMPANG — Pemesanan Kuliner Online & QRIS"
+                data-preview-key="p_kebab_title"
                 data-preview-live="https://kebab-simpang.vercel.app"
                 data-preview-repo="https://github.com/ikram-daffa/kebab-simpang">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
@@ -166,10 +166,10 @@
                 <span class="badge-pill accent">Node.js &amp; Express 5</span>
                 <span class="badge-pill">Neon PostgreSQL</span>
                 <span class="badge-pill">SQLite</span>
-                <span class="badge-pill">QRIS Dinamis</span>
+                <span class="badge-pill" data-i18n="tag_dynamic_qris">QRIS Dinamis</span>
               </div>
               <h2 class="font-display text-2xl font-bold" data-i18n="p_kebab_title">
-                KEBAB SIMPANG — Pemesanan Kuliner Online, QRIS &amp; Dashboard Admin
+                KEBAB SIMPANG: Pemesanan Kuliner Online, QRIS &amp; Dashboard Admin
               </h2>
               <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="p_kebab_desc">
                 Aplikasi pemesanan kuliner multi-halaman (12 halaman) dengan keranjang persisten, pembayaran QRIS Dinamis kode unik, pelacakan pesanan real-time, serta panel Admin KPI.
@@ -201,11 +201,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r border-[var(--border)] min-w-0">
             <div class="project-shot-wrap side-split">
-              <img src="assets/projects/luckvault.png" alt="Tangkapan layar aplikasi LuckVault" loading="lazy">
+              <img src="assets/projects/luckvault.png" alt="LuckVault" loading="lazy">
               <button type="button" class="shot-zoom-trigger"
                 data-modal-target="preview-modal" data-modal-toggle="preview-modal"
                 data-preview-src="assets/projects/luckvault.png"
-                data-preview-title="LuckVault — Platform Interaktif, QRIS & E-Wallet"
+                data-preview-key="p_luck_title"
                 data-preview-live="https://luckvault-game.vercel.app"
                 data-preview-repo="https://github.com/ikram-daffa/luckvault-game">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
@@ -223,7 +223,7 @@
                 <span class="badge-pill">QRIS Top-Up</span>
               </div>
               <h2 class="font-display text-2xl font-bold" data-i18n="p_luck_title">
-                LuckVault — Platform Interaktif, Top-Up QRIS &amp; Dompet Digital
+                LuckVault: Platform Interaktif, Top-Up QRIS &amp; Dompet Digital
               </h2>
               <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="p_luck_desc">
                 Aplikasi web interaktif terintegrasi dengan sinkronisasi akun lintas perangkat, pengisian saldo QRIS otomatis, penukaran voucher pulsa, dan pencatatan transaksi.
@@ -255,11 +255,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r border-[var(--border)] min-w-0">
             <div class="project-shot-wrap side-split">
-              <img src="assets/projects/weldpro.png" alt="Tangkapan layar situs WELDPRO" loading="lazy">
+              <img src="assets/projects/weldpro.png" alt="WELDPRO" loading="lazy">
               <button type="button" class="shot-zoom-trigger"
                 data-modal-target="preview-modal" data-modal-toggle="preview-modal"
                 data-preview-src="assets/projects/weldpro.png"
-                data-preview-title="WELDPRO — Company Profile Bengkel Las & Fabrikasi"
+                data-preview-key="p_weld_title"
                 data-preview-live="https://bengkellas.vercel.app"
                 data-preview-repo="https://github.com/ikram-daffa/bengkellas">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
@@ -274,10 +274,10 @@
                 <span class="badge-pill accent">Tailwind CSS</span>
                 <span class="badge-pill">HTML5</span>
                 <span class="badge-pill">JavaScript</span>
-                <span class="badge-pill">Responsive Design</span>
+                <span class="badge-pill" data-i18n="tag_responsive">Desain Responsif</span>
               </div>
               <h2 class="font-display text-2xl font-bold" data-i18n="p_weld_title">
-                WELDPRO — Company Profile &amp; Portofolio Bengkel Las Profesional
+                WELDPRO: Profil Perusahaan &amp; Portofolio Bengkel Las Profesional
               </h2>
               <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="p_weld_desc">
                 Situs web profil perusahaan dan katalog fabrikasi konstruksi metal modern dengan galeri proyek dinamis serta alur konsultasi layanan yang responsif.
@@ -309,11 +309,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-6 border-b lg:border-b-0 lg:border-r border-[var(--border)] min-w-0">
             <div class="project-shot-wrap side-split">
-              <img src="assets/projects/toko-kelontong.png" alt="Tangkapan layar aplikasi Toko Kelontong" loading="lazy">
+              <img src="assets/projects/toko-kelontong.png" alt="Toko Kelontong" loading="lazy">
               <button type="button" class="shot-zoom-trigger"
                 data-modal-target="preview-modal" data-modal-toggle="preview-modal"
                 data-preview-src="assets/projects/toko-kelontong.png"
-                data-preview-title="Aplikasi Toko Kelontong — Laravel 12 & Bootstrap 5"
+                data-preview-key="p_toko_title"
                 data-preview-live="https://tokokelontongvercel.vercel.app"
                 data-preview-repo="https://github.com/ikram-daffa/toko-kelontong">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
@@ -328,10 +328,10 @@
                 <span class="badge-pill accent">Laravel 12</span>
                 <span class="badge-pill">PHP</span>
                 <span class="badge-pill">Bootstrap 5</span>
-                <span class="badge-pill">CRUD Inventaris</span>
+                <span class="badge-pill" data-i18n="tag_inventory_crud">CRUD Inventaris</span>
               </div>
               <h2 class="font-display text-2xl font-bold" data-i18n="p_toko_title">
-                Aplikasi Toko Kelontong — Sistem Manajemen Produk &amp; Inventaris
+                Aplikasi Toko Kelontong: Sistem Manajemen Produk &amp; Inventaris
               </h2>
               <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="p_toko_desc">
                 Sistem pengelolaan katalog produk, autentikasi pengelola toko, dan pencatatan stok ritel terstruktur yang dibangun menggunakan Laravel 12 serta Bootstrap 5.
@@ -359,14 +359,14 @@
     <div class="relative p-4 w-full max-w-4xl max-h-full">
       <div class="tactile-frame">
         <div class="tactile-frame__bar">
-          <strong class="font-display text-sm text-[var(--ink)]" id="previewModalTitle">Pratinjau Aplikasi</strong>
-          <button type="button" data-modal-hide="preview-modal" class="btn-tactile-sm" aria-label="Tutup pratinjau">
+          <strong class="font-display text-sm text-[var(--ink)]" id="previewModalTitle" data-i18n="modal_default_title">Pratinjau Aplikasi</strong>
+          <button type="button" data-modal-hide="preview-modal" class="btn-tactile-sm" aria-label="Tutup" data-i18n-aria="btn_close">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-            <span>Tutup</span>
+            <span data-i18n="btn_close">Tutup</span>
           </button>
         </div>
         <div class="tactile-frame__body space-y-4">
-          <img id="previewModalImg" src="assets/projects/drapay.png" alt="Pratinjau Aplikasi" class="w-full rounded-xl border border-[var(--border)]">
+          <img id="previewModalImg" src="assets/projects/drapay.png" alt="Preview" class="w-full rounded-xl border border-[var(--border)]">
           <div class="flex flex-wrap items-center justify-end gap-3">
             <a id="previewModalRepo" href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-secondary text-xs py-2.5 px-4">
               <span data-i18n="btn_repo">Kode Sumber</span>
@@ -382,8 +382,8 @@
 
   <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa — Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
+        © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>

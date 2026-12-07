@@ -10,7 +10,7 @@
   </script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page-title="page_title_about">
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
@@ -19,14 +19,14 @@
         <span class="brand-monogram">ID</span>
         <div class="leading-tight">
           <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
-        <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
-        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+        <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
+        <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
           <span class="slider">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
@@ -34,7 +34,7 @@
           </span>
         </label>
         <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
-          <span class="sr-only">Buka menu navigasi</span>
+          <span class="sr-only" data-i18n="sr_menu">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
@@ -61,7 +61,7 @@
         Tentang Ikram Daffa
       </h1>
       <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="about_lead">
-        Full-Stack Web Developer yang mengutamakan kualitas arsitektur kode, kecepatan eksekusi aplikasi, dan ketepatan desain antarmuka pengguna.
+        Pengembang web Full-Stack yang mengutamakan kualitas arsitektur kode, kecepatan eksekusi aplikasi, dan ketepatan desain antarmuka pengguna.
       </p>
     </div>
 
@@ -69,8 +69,8 @@
       <!-- Left Column: Biodata -->
       <div class="lg:col-span-5 tactile-frame spotlight-card">
         <div class="tactile-frame__bar">
-          <span>Identitas Pengembang</span>
-          <span>Bogor, Jawa Barat</span>
+          <span data-i18n="about_card_bar">Identitas Pengembang</span>
+          <span data-i18n="loc_bogor_jb">Bogor, Jawa Barat</span>
         </div>
         <div class="tactile-frame__body space-y-4">
           <div class="portrait-frame">
@@ -79,26 +79,26 @@
 
           <dl class="divide-y divide-[var(--border)] text-sm pt-1">
             <div class="py-3 flex items-center justify-between gap-3">
-              <dt class="text-xs text-[var(--muted)]">Nama</dt>
+              <dt class="text-xs text-[var(--muted)]" data-i18n="about_lbl_name">Nama</dt>
               <dd class="font-semibold">Ikram Daffa</dd>
             </div>
             <div class="py-3 flex items-center justify-between gap-3">
-              <dt class="text-xs text-[var(--muted)]">Spesialisasi</dt>
-              <dd class="font-semibold text-right">Full-Stack Web Development &amp; UI/UX</dd>
+              <dt class="text-xs text-[var(--muted)]" data-i18n="about_lbl_spec">Spesialisasi</dt>
+              <dd class="font-semibold text-right" data-i18n="about_val_spec">Pengembangan Web Full-Stack &amp; UI/UX</dd>
             </div>
             <div class="py-3 flex items-center justify-between gap-3">
               <div>
                 <dt class="text-xs text-[var(--muted)]">GitHub</dt>
                 <dd><a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="font-mono-code text-xs font-semibold hover:underline">github.com/ikram-daffa</a></dd>
               </div>
-              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka</a>
+              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm" data-i18n="btn_open">Buka</a>
             </div>
             <div class="py-3 flex items-center justify-between gap-3">
               <div>
-                <dt class="text-xs text-[var(--muted)]">Alamat Email</dt>
+                <dt class="text-xs text-[var(--muted)]" data-i18n="about_lbl_email">Alamat Email</dt>
                 <dd class="font-mono-code text-xs font-semibold">eldafdra@gmail.com</dd>
               </div>
-              <button type="button" class="btn-tactile-sm" data-copy="eldafdra@gmail.com">Salin</button>
+              <button type="button" class="btn-tactile-sm" data-copy="eldafdra@gmail.com" data-i18n="btn_copy">Salin</button>
             </div>
           </dl>
         </div>
@@ -107,11 +107,11 @@
       <!-- Right Column: Narrative & Flowbite Accordion -->
       <div class="lg:col-span-7 space-y-6">
         <div class="tactile-card spotlight-card space-y-3">
-          <h2 class="font-display text-2xl font-bold">Arsitektur Web Modern &amp; Produk Siap Produksi</h2>
-          <p class="text-[var(--muted)] leading-relaxed">
+          <h2 class="font-display text-2xl font-bold" data-i18n="about_h2">Arsitektur Web Modern &amp; Produk Siap Produksi</h2>
+          <p class="text-[var(--muted)] leading-relaxed" data-i18n="about_p1">
             Saya berfokus merancang dan membangun aplikasi web yang memadukan desain antarmuka yang bersih dengan sistem backend yang andal. Pengalaman pengembangan saya mencakup pembuatan platform transaksi digital PPOB, sistem pemesanan multi-halaman berintegrasi QRIS otomatis, hingga dashboard analitik real-time.
           </p>
-          <p class="text-[var(--muted)] leading-relaxed">
+          <p class="text-[var(--muted)] leading-relaxed" data-i18n-html="about_p2_html">
             Setiap proyek dibangun menggunakan standar ekosistem modern seperti <strong>React, Next.js, TypeScript, Node.js/Express, dan Laravel</strong>, didukung manajemen basis data relasional (PostgreSQL, Prisma, MySQL) serta deployment serverless di <strong>Vercel</strong>.
           </p>
         </div>
@@ -119,41 +119,41 @@
         <!-- Flowbite Accordion -->
         <div class="tactile-frame">
           <div class="tactile-frame__bar">
-            <span>Bidang Fokus &amp; Pendekatan Teknis</span>
-            <span>Arsitektur Sistem</span>
+            <span data-i18n="about_acc_bar_l">Bidang Fokus &amp; Pendekatan Teknis</span>
+            <span data-i18n="about_acc_bar_r">Arsitektur Sistem</span>
           </div>
           <div id="accordion-focus" data-accordion="collapse">
             <h2 id="acc-heading-1">
               <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-1" aria-expanded="true" aria-controls="acc-body-1">
-                <span>Pengembangan Aplikasi Full-Stack &amp; Cloud</span>
+                <span data-i18n="about_acc_1_q">Pengembangan Aplikasi Full-Stack &amp; Cloud</span>
                 <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
                 </svg>
               </button>
             </h2>
             <div id="acc-body-1" class="border-b border-[var(--border)]" aria-labelledby="acc-heading-1">
-              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed">
+              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n-html="about_acc_1_a_html">
                 Merancang arsitektur aplikasi ujung-ke-ujung dengan <strong>Next.js, React, Node.js/Express, serta Laravel</strong> yang terhubung pada basis data PostgreSQL (Neon), Prisma ORM, MySQL, dan Upstash Redis.
               </div>
             </div>
 
             <h2 id="acc-heading-2">
               <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left border-b border-[var(--border)]" data-accordion-target="#acc-body-2" aria-expanded="false" aria-controls="acc-body-2">
-                <span>Integrasi QRIS, PPOB &amp; Dashboard Operasional</span>
+                <span data-i18n="about_acc_2_q">Integrasi QRIS, PPOB &amp; Dashboard Operasional</span>
                 <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
                 </svg>
               </button>
             </h2>
             <div id="acc-body-2" class="hidden border-b border-[var(--border)]" aria-labelledby="acc-heading-2">
-              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed">
+              <div class="p-5 text-sm text-[var(--muted)] leading-relaxed" data-i18n="about_acc_2_a">
                 Mengimplementasikan alur pembayaran QRIS dengan verifikasi nominal unik, pelacakan status transaksi multi-tahap, pengelolaan dompet digital, serta ekspor laporan penjualan terstruktur.
               </div>
             </div>
 
             <h2 id="acc-heading-3">
               <button type="button" class="flex items-center justify-between w-full p-5 font-display font-bold text-left" data-accordion-target="#acc-body-3" aria-expanded="false" aria-controls="acc-body-3">
-                <span>Dokumentasi Repositori &amp; Akses Produksi</span>
+                <span data-i18n="about_acc_3_q">Dokumentasi Repositori &amp; Akses Produksi</span>
                 <svg data-accordion-icon class="w-3 h-3 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
                   <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
                 </svg>
@@ -161,10 +161,10 @@
             </h2>
             <div id="acc-body-3" class="hidden border-t border-[var(--border)]" aria-labelledby="acc-heading-3">
               <div class="p-5 text-sm text-[var(--muted)] leading-relaxed space-y-3">
-                <p>Seluruh proyek utama terdokumentasi di GitHub dan telah di-deploy ke lingkungan produksi Vercel sehingga dapat diuji kapan saja.</p>
+                <p data-i18n="about_acc_3_a">Seluruh proyek utama terdokumentasi di GitHub dan telah di-deploy ke lingkungan produksi Vercel sehingga dapat diuji kapan saja.</p>
                 <div class="flex flex-wrap gap-3">
-                  <a href="project.html" class="btn-tactile-sm active-filter">Lihat Proyek Live</a>
-                  <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka GitHub</a>
+                  <a href="project.html" class="btn-tactile-sm active-filter" data-i18n="about_btn_live_proj">Lihat Proyek Live</a>
+                  <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm" data-i18n="about_btn_open_gh">Buka GitHub</a>
                 </div>
               </div>
             </div>
@@ -176,8 +176,8 @@
 
   <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa — Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
+        © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>

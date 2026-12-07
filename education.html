@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pendidikan — Ikram Daffa</title>
+  <title>Riwayat Pendidikan — Ikram Daffa</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class' };
   </script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-page-title="page_title_edu">
 
   <!-- NAVBAR -->
   <nav class="site-navbar sticky top-0 z-40 w-full">
@@ -19,14 +19,14 @@
         <span class="brand-monogram">ID</span>
         <div class="leading-tight">
           <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
-          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
-        <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
-        <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+        <button type="button" id="langToggle" class="btn-tactile-sm" title="Ubah bahasa ke Inggris (EN)" data-i18n-title="tip_lang">ID</button>
+        <label class="tactile-switch" title="Ubah tema terang atau gelap" data-i18n-title="tip_theme">
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah tema terang atau gelap" data-i18n-aria="tip_theme">
           <span class="slider">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
@@ -34,7 +34,7 @@
           </span>
         </label>
         <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
-          <span class="sr-only">Buka menu navigasi</span>
+          <span class="sr-only" data-i18n="sr_menu">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
@@ -72,13 +72,13 @@
           <span class="absolute flex items-center justify-center w-4 h-4 bg-[var(--accent)] rounded-full -start-[8.5px] mt-6 ring-4 ring-[var(--bg)]"></span>
           <div class="tactile-frame spotlight-card">
             <div class="tactile-frame__bar">
-              <span class="font-mono-code text-xs">2025 — Sekarang</span>
-              <span class="badge-pill status">Pendidikan Aktif</span>
+              <span class="font-mono-code text-xs" data-i18n="edu_1_year">2025 — Sekarang</span>
+              <span class="badge-pill status" data-i18n="edu_1_badge">Pendidikan Aktif</span>
             </div>
             <div class="tactile-frame__body space-y-3">
               <h2 class="font-display text-2xl font-bold">SMK Bina Mandiri Multimedia</h2>
-              <p class="text-xs font-semibold text-[var(--accent)]">Kompetensi Keahlian: Rekayasa Perangkat Lunak (RPL) — Bogor</p>
-              <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed">
+              <p class="text-xs font-semibold text-[var(--accent-text)]" data-i18n="edu_1_major">Kompetensi Keahlian: Rekayasa Perangkat Lunak (RPL) — Bogor</p>
+              <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed" data-i18n="edu_1_desc">
                 Mendalami rekayasa aplikasi web full-stack, arsitektur basis data relasional, algoritma pemrograman terstruktur, serta desain antarmuka pengguna modern.
               </p>
             </div>
@@ -92,7 +92,7 @@
               <h2 class="font-display text-xl font-bold">SMPIT Darul Muqorrobin</h2>
               <span class="badge-pill font-mono-code text-xs">2024</span>
             </div>
-            <p class="text-sm text-[var(--muted)] leading-relaxed">
+            <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="edu_2_desc">
               Menempuh pendidikan menengah pertama dalam lingkungan pendidikan terpadu yang menekankan pembentukan karakter, kedisiplinan, serta etika akademik.
             </p>
           </div>
@@ -105,7 +105,7 @@
               <h2 class="font-display text-xl font-bold">MTS Darunnajah 2 Cipining</h2>
               <span class="badge-pill font-mono-code text-xs">2022 — 2023</span>
             </div>
-            <p class="text-sm text-[var(--muted)] leading-relaxed">
+            <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="edu_3_desc">
               Mengembangkan kemandirian belajar, kemampuan adaptasi, manajemen waktu yang teratur, serta tanggung jawab dalam kegiatan akademik dan kepesantrenan.
             </p>
           </div>
@@ -118,7 +118,7 @@
               <h2 class="font-display text-xl font-bold">SDIT Tunas Islam Global</h2>
               <span class="badge-pill font-mono-code text-xs">2015 — 2021</span>
             </div>
-            <p class="text-sm text-[var(--muted)] leading-relaxed">
+            <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="edu_4_desc">
               Menyelesaikan pendidikan dasar dengan pembiasaan kedisiplinan, ketekunan belajar, serta penguatan dasar akademik.
             </p>
           </div>
@@ -130,8 +130,8 @@
 
   <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa — Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left" data-i18n="footer_copy">
+        © 2026 Ikram Daffa — Pengembang Web Full-Stack
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
