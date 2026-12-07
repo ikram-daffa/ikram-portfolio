@@ -16,25 +16,27 @@
   <nav class="site-navbar sticky top-0 z-40 w-full">
     <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3">
-        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
-          ID
-        </span>
+        <span class="brand-monogram">ID</span>
         <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa</span>
-          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
+          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
         <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
-          <span class="slider"></span>
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+          <span class="slider">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="slider-thumb"></span>
+          </span>
         </label>
-        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
           <span class="sr-only">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
         </button>
       </div>
@@ -54,57 +56,55 @@
   </nav>
 
   <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-10">
-      <span class="badge-pill accent mb-2.5" data-i18n="contact_tag">INFORMASI KONTAK</span>
-      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3" data-i18n="contact_title">
+    <div class="mb-10 space-y-3">
+      <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="contact_title">
         Saluran Komunikasi Resmi
       </h1>
-      <p class="text-base sm:text-lg text-[var(--muted)] max-w-3xl" data-i18n="contact_lead">
-        Silakan hubungi saya melalui formulir pesan cepat atau tautan resmi di bawah ini untuk diskusi seputar pengembangan perangkat lunak.
+      <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="contact_lead">
+        Silakan hubungi saya melalui formulir pesan cepat atau tautan akun resmi di bawah ini untuk diskusi mengenai pengembangan perangkat lunak.
       </p>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       <!-- Contact Info Card -->
-      <div class="lg:col-span-5 tactile-card space-y-5">
+      <div class="lg:col-span-5 tactile-card spotlight-card space-y-5">
         <div>
-          <span class="badge-pill accent mb-3">Tautan Langsung</span>
           <h2 class="font-display text-2xl font-bold mb-2">Kontak &amp; Profil Resmi</h2>
           <p class="text-sm text-[var(--muted)] mb-5">
             Salin alamat kontak dengan satu klik atau kunjungi akun resmi saya melalui saluran berikut:
           </p>
 
-          <div class="space-y-3 text-sm">
-            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+          <div class="divide-y divide-[var(--border)] text-sm border-t border-[var(--border)]">
+            <div class="py-3.5 flex items-center justify-between gap-3">
               <div>
-                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">GitHub</span>
-                <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="font-semibold hover:underline">github.com/ikram-daffa</a>
+                <span class="block text-xs text-[var(--muted)]">GitHub</span>
+                <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="font-mono-code text-xs font-semibold hover:underline">github.com/ikram-daffa</a>
               </div>
-              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka ↗</a>
+              <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">Buka</a>
             </div>
 
-            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+            <div class="py-3.5 flex items-center justify-between gap-3">
               <div>
-                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Email Resmi</span>
-                <a href="mailto:eldafdra@gmail.com" class="font-semibold hover:underline">eldafdra@gmail.com</a>
+                <span class="block text-xs text-[var(--muted)]">Email Resmi</span>
+                <a href="mailto:eldafdra@gmail.com" class="font-mono-code text-xs font-semibold hover:underline">eldafdra@gmail.com</a>
               </div>
               <button type="button" class="btn-tactile-sm" data-copy="eldafdra@gmail.com">Salin</button>
             </div>
 
-            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+            <div class="py-3.5 flex items-center justify-between gap-3">
               <div>
-                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Telepon / WhatsApp</span>
-                <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="font-semibold hover:underline">+62 851-8312-5418</a>
+                <span class="block text-xs text-[var(--muted)]">Telepon / WhatsApp</span>
+                <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="font-mono-code text-xs font-semibold hover:underline">+62 851-8312-5418</a>
               </div>
               <button type="button" class="btn-tactile-sm" data-copy="085183125418">Salin</button>
             </div>
 
-            <div class="p-3.5 rounded-xl border border-[var(--border-soft)] bg-[var(--surface-subtle)] flex items-center justify-between gap-2">
+            <div class="py-3.5 flex items-center justify-between gap-3">
               <div>
-                <span class="block font-mono-code text-[11px] text-[var(--muted)] uppercase">Instagram</span>
-                <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="font-semibold hover:underline">@el_dafdra</a>
+                <span class="block text-xs text-[var(--muted)]">Instagram</span>
+                <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="font-mono-code text-xs font-semibold hover:underline">@el_dafdra</a>
               </div>
-              <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Buka ↗</a>
+              <a href="https://www.instagram.com/el_dafdra/" target="_blank" rel="noopener" class="btn-tactile-sm">Buka</a>
             </div>
           </div>
         </div>
@@ -113,33 +113,33 @@
       <!-- Contact Form Frame -->
       <div class="lg:col-span-7 tactile-frame">
         <div class="tactile-frame__bar">
-          <div class="frame-dots"><span></span><span></span><span></span></div>
           <span>Formulir Pengiriman Pesan</span>
-          <span>Bogor, ID</span>
+          <span>Bogor, Indonesia</span>
         </div>
         <div class="tactile-frame__body">
           <form id="contactForm" class="space-y-4">
             <div>
-              <label for="senderName" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Nama Lengkap / Instansi</label>
+              <label for="senderName" class="block text-xs font-semibold text-[var(--muted)] mb-1.5">Nama Lengkap / Instansi</label>
               <input type="text" id="senderName" class="form-field" placeholder="Contoh: Budi Santoso — PT Contoh Teknologi" required>
             </div>
 
             <div>
-              <label for="senderEmail" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Alamat Email</label>
+              <label for="senderEmail" class="block text-xs font-semibold text-[var(--muted)] mb-1.5">Alamat Email</label>
               <input type="email" id="senderEmail" class="form-field" placeholder="nama@domain.com" required>
             </div>
 
             <div>
-              <label for="senderMsg" class="block font-mono-code text-xs font-semibold uppercase text-[var(--muted)] mb-1.5">Isi Pesan</label>
+              <label for="senderMsg" class="block text-xs font-semibold text-[var(--muted)] mb-1.5">Isi Pesan</label>
               <textarea id="senderMsg" rows="4" class="form-field" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." required></textarea>
             </div>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-2">
               <button type="submit" class="btn-tactile-primary">
-                Kirim Pesan via WhatsApp →
+                <span>Kirim Pesan via WhatsApp</span>
+                <svg class="icon-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </button>
               <button type="button" id="sendMailBtn" class="btn-tactile-secondary">
-                Kirim melalui Email
+                <span>Kirim melalui Email</span>
               </button>
             </div>
           </form>
@@ -148,10 +148,10 @@
     </div>
   </main>
 
-  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
+  <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa · Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa — Full-Stack Web Developer
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>

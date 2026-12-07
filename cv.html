@@ -16,25 +16,27 @@
   <nav class="site-navbar sticky top-0 z-40 w-full">
     <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3">
-        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
-          ID
-        </span>
+        <span class="brand-monogram">ID</span>
         <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa</span>
-          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
+          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
         <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
-          <span class="slider"></span>
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+          <span class="slider">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="slider-thumb"></span>
+          </span>
         </label>
-        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
           <span class="sr-only">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
         </button>
       </div>
@@ -54,22 +56,20 @@
   </nav>
 
   <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-10">
-      <span class="badge-pill accent mb-2.5" data-i18n="cv_tag">DOKUMEN RESMI</span>
-      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3" data-i18n="cv_title">
+    <div class="mb-10 space-y-3">
+      <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="cv_title">
         Curriculum Vitae
       </h1>
-      <p class="text-base sm:text-lg text-[var(--muted)] max-w-3xl" data-i18n="cv_lead">
+      <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="cv_lead">
         Tinjau ringkasan profil dan rekam jejak teknis saya secara langsung atau unduh dokumen resmi dalam format PDF.
       </p>
     </div>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       <div class="lg:col-span-5 space-y-6">
-        <div class="tactile-card space-y-5">
-          <div>
-            <span class="badge-pill accent mb-3">Format PDF · Siap Cetak</span>
-            <h2 class="font-display text-2xl font-bold mb-2">Unduh Dokumen CV</h2>
+        <div class="tactile-card spotlight-card space-y-5">
+          <div class="space-y-2">
+            <h2 class="font-display text-2xl font-bold">Unduh Dokumen CV</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Dokumen ini memuat ringkasan profil, kompetensi teknis pengembangan perangkat lunak, riwayat pendidikan, serta rekam jejak pembuatan aplikasi.
             </p>
@@ -77,31 +77,32 @@
 
           <div class="flex flex-col gap-3">
             <a href="cv.pdf" download class="btn-tactile-primary w-full">
-              Unduh CV Resmi (PDF) ↓
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+              <span>Unduh CV Resmi (PDF)</span>
             </a>
             <a href="cv.pdf" target="_blank" rel="noopener" class="btn-tactile-secondary w-full">
-              Buka Dokumen di Tab Baru ↗
+              <span>Buka Dokumen di Tab Baru</span>
+              <svg class="icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
             </a>
           </div>
         </div>
 
-        <div class="tactile-card space-y-3">
+        <div class="tactile-card spotlight-card space-y-3">
           <h3 class="font-display text-lg font-bold">Intisari Profil</h3>
-          <ul class="space-y-2 text-sm text-[var(--muted)]">
-            <li>• <strong class="text-[var(--ink)]">Nama:</strong> Ikram Daffa</li>
-            <li>• <strong class="text-[var(--ink)]">Bidang:</strong> Full-Stack Web Development</li>
-            <li>• <strong class="text-[var(--ink)]">Domisili:</strong> Bogor, Jawa Barat, Indonesia</li>
-            <li>• <strong class="text-[var(--ink)]">GitHub:</strong> github.com/ikram-daffa</li>
-            <li>• <strong class="text-[var(--ink)]">Email:</strong> eldafdra@gmail.com</li>
+          <ul class="space-y-2.5 text-sm text-[var(--muted)]">
+            <li><strong class="text-[var(--ink)]">Nama:</strong> Ikram Daffa</li>
+            <li><strong class="text-[var(--ink)]">Bidang:</strong> Full-Stack Web Development</li>
+            <li><strong class="text-[var(--ink)]">Domisili:</strong> Bogor, Jawa Barat, Indonesia</li>
+            <li><strong class="text-[var(--ink)]">GitHub:</strong> <span class="font-mono-code text-xs">github.com/ikram-daffa</span></li>
+            <li><strong class="text-[var(--ink)]">Email:</strong> <span class="font-mono-code text-xs">eldafdra@gmail.com</span></li>
           </ul>
         </div>
       </div>
 
       <div class="lg:col-span-7 tactile-frame">
         <div class="tactile-frame__bar">
-          <div class="frame-dots"><span></span><span></span><span></span></div>
-          <span>Pratinjau Dokumen · cv.pdf</span>
-          <span>A4</span>
+          <span class="viewport-domain font-mono-code">cv.pdf</span>
+          <span>Format A4</span>
         </div>
         <div class="h-[680px] bg-white">
           <iframe src="cv.pdf" title="Pratinjau Curriculum Vitae Ikram Daffa" class="w-full h-full border-0"></iframe>
@@ -110,10 +111,10 @@
     </div>
   </main>
 
-  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
+  <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa · Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa — Full-Stack Web Developer
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>

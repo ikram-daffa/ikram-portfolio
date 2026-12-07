@@ -16,25 +16,27 @@
   <nav class="site-navbar sticky top-0 z-40 w-full">
     <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3.5">
       <a href="index.html" class="flex items-center gap-3">
-        <span class="inline-grid place-items-center w-10 h-10 rounded-lg bg-[#dc381f] text-white font-mono-code font-bold text-sm border-2 border-[var(--border)] shadow-[0_2px_0_var(--shadow-color)]">
-          ID
-        </span>
+        <span class="brand-monogram">ID</span>
         <div class="leading-tight">
-          <span class="block font-display font-bold text-base sm:text-lg tracking-tight">Ikram Daffa</span>
-          <span class="block font-mono-code text-[11px] text-[var(--muted)]">Full-Stack Web Developer</span>
+          <span class="block font-display font-bold text-base sm:text-lg">Ikram Daffa</span>
+          <span class="block text-xs text-[var(--muted)]">Full-Stack Web Developer</span>
         </div>
       </a>
 
       <div class="flex items-center gap-2.5 md:order-2">
         <button type="button" id="langToggle" class="btn-tactile-sm">ID</button>
         <label class="tactile-switch" title="Ubah Tema Terang / Gelap">
-          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema">
-          <span class="slider"></span>
+          <input type="checkbox" id="themeSwitch" aria-label="Ubah Tema Terang atau Gelap">
+          <span class="slider">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="slider-thumb"></span>
+          </span>
         </label>
-        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border-2 border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
           <span class="sr-only">Buka menu navigasi</span>
           <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
         </button>
       </div>
@@ -54,32 +56,31 @@
   </nav>
 
   <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-8">
-      <span class="badge-pill accent mb-2.5" data-i18n="skill_tag">ARSENAL TEKNOLOGI</span>
-      <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-3" data-i18n="skill_title">
+    <div class="mb-8 space-y-3">
+      <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="skill_title">
         Spesialisasi Teknis &amp; Perangkat Pengembangan
       </h1>
-      <p class="text-base sm:text-lg text-[var(--muted)] max-w-3xl" data-i18n="skill_lead">
-        Rangkaian bahasa pemrograman, kerangka kerja modern, basis data, dan infrastruktur cloud yang saya gunakan dalam pengembangan perangkat lunak.
+      <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="skill_lead">
+        Bahasa pemrograman, kerangka kerja modern, basis data relasional, serta infrastruktur cloud yang menopang setiap aplikasi produksi saya.
       </p>
     </div>
 
-    <!-- INTERACTIVE TABS -->
-    <div class="mb-8 border-b-2 border-[var(--border)] pb-4">
+    <!-- FLOWBITE INTERACTIVE TABS -->
+    <div class="mb-8 border-b border-[var(--border)] pb-4">
       <ul class="flex flex-wrap gap-2.5" id="skill-tabs" data-tabs-toggle="#skill-tab-content" role="tablist">
         <li role="presentation">
           <button class="btn-tactile-sm" id="frontend-tab" data-tabs-target="#frontend-panel" type="button" role="tab" aria-controls="frontend-panel" aria-selected="true">
-            01 · Frontend &amp; Antarmuka Modern
+            Frontend &amp; Antarmuka Modern
           </button>
         </li>
         <li role="presentation">
           <button class="btn-tactile-sm" id="backend-tab" data-tabs-target="#backend-panel" type="button" role="tab" aria-controls="backend-panel" aria-selected="false">
-            02 · Backend, ORM &amp; Basis Data
+            Backend, ORM &amp; Basis Data
           </button>
         </li>
         <li role="presentation">
           <button class="btn-tactile-sm" id="cloud-tab" data-tabs-target="#cloud-panel" type="button" role="tab" aria-controls="cloud-panel" aria-selected="false">
-            03 · Cloud, Pembayaran &amp; Ekosistem Kerja
+            Cloud, Pembayaran &amp; Ekosistem Kerja
           </button>
         </li>
       </ul>
@@ -88,36 +89,44 @@
     <div id="skill-tab-content">
       <!-- TAB 1: FRONTEND -->
       <div class="hidden" id="frontend-panel" role="tabpanel" aria-labelledby="frontend-tab">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">Framework Utama</span>
-            <h2 class="font-display text-xl font-bold">React 19 &amp; Next.js 15</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="tactile-card spotlight-card space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-xl font-bold">React 19 &amp; Next.js 15</h2>
+              <span class="badge-pill accent">Framework Utama</span>
+            </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Pembangunan aplikasi web full-stack modern dengan App Router, komponen sisi server dan klien, serta optimasi performa produksi.
             </p>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">Bahasa Utama</span>
-            <h2 class="font-display text-xl font-bold">TypeScript &amp; JavaScript</h2>
+          <div class="tactile-card spotlight-card space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-xl font-bold">TypeScript &amp; JavaScript</h2>
+              <span class="badge-pill accent">Bahasa Utama</span>
+            </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Penulisan kode yang aman terhadap tipe data (type-safe), pengelolaan state aplikasi kompleks, serta interaksi antarmuka dinamis.
             </p>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill w-fit">Styling &amp; Desain</span>
-            <h2 class="font-display text-xl font-bold">Tailwind CSS, Bootstrap 5 &amp; Figma</h2>
+          <div class="tactile-card spotlight-card space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-xl font-bold">Tailwind CSS, Bootstrap 5 &amp; Figma</h2>
+              <span class="badge-pill">Styling &amp; UI/UX</span>
+            </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Perancangan antarmuka responsif, sistem tema adaptif terang/gelap, serta pembuatan prototipe tata letak presisi.
             </p>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill w-fit">Fondasi Web</span>
-            <h2 class="font-display text-xl font-bold">HTML5, CSS3 &amp; Vite</h2>
+          <div class="tactile-card spotlight-card space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-display text-xl font-bold">HTML5, CSS3 &amp; Vite</h2>
+              <span class="badge-pill">Fondasi Web</span>
+            </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
-              Struktur dokumen web semantik, animasi CSS halus, serta perakitan bundel frontend berkecepatan tinggi.
+              Struktur dokumen web semantik, transisi antarmuka yang halus, serta perakitan bundel frontend berkecepatan tinggi.
             </p>
           </div>
         </div>
@@ -125,68 +134,68 @@
 
       <!-- TAB 2: BACKEND & DATABASE -->
       <div class="hidden" id="backend-panel" role="tabpanel" aria-labelledby="backend-tab">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">Runtime &amp; API</span>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">Node.js &amp; Express 5</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Pembuatan REST API berkinerja tinggi, pemrosesan pesanan multi-tahap, autentikasi sesi, serta pengelolaan ekspor data laporan.
             </p>
+            <span class="badge-pill accent w-fit">Runtime &amp; API</span>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">PHP Framework</span>
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">Laravel 12 &amp; PHP</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Pengembangan aplikasi manajemen inventaris dan katalog produk berarsitektur MVC yang rapi dan terstruktur.
             </p>
+            <span class="badge-pill accent w-fit">PHP Framework</span>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">Basis Data &amp; ORM</span>
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">PostgreSQL (Neon), Prisma &amp; MySQL</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Pemodelan skema relasional, migrasi basis data terkelola dengan Prisma ORM, serta penyimpanan hybrid dengan SQLite &amp; Upstash Redis.
             </p>
+            <span class="badge-pill accent w-fit">Basis Data &amp; ORM</span>
           </div>
         </div>
       </div>
 
       <!-- TAB 3: CLOUD & WORKFLOW -->
       <div class="hidden" id="cloud-panel" role="tabpanel" aria-labelledby="cloud-tab">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill accent w-fit">Cloud &amp; Hosting</span>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">Vercel Serverless Deployment</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Otomatisasi rilis aplikasi produksi dari repositori GitHub ke jaringan edge dan serverless Vercel secara berkesinambungan.
             </p>
+            <span class="badge-pill accent w-fit">Cloud &amp; Hosting</span>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill w-fit">Fintech &amp; Transaksi</span>
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">Integrasi QRIS, PPOB &amp; E-Wallet</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Perancangan sistem verifikasi pembayaran kode unik 3 digit, alur top-up gim/pulsa, serta pencatatan mutasi saldo pengguna.
             </p>
+            <span class="badge-pill w-fit">Transaksi Digital</span>
           </div>
 
-          <div class="tactile-card space-y-3">
-            <span class="badge-pill w-fit">Manajemen Kode</span>
+          <div class="tactile-card spotlight-card space-y-3">
             <h2 class="font-display text-xl font-bold">Git, GitHub &amp; VS Code</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed">
               Pengelolaan versi kode sumber yang terstruktur, dokumentasi teknis repositori, serta proses debugging sistematis.
             </p>
+            <span class="badge-pill w-fit">Manajemen Kode</span>
           </div>
         </div>
       </div>
     </div>
   </main>
 
-  <footer class="border-t-2 border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
+  <footer class="border-t border-[var(--border)] bg-[var(--surface)] py-8 mt-12">
     <div class="max-w-screen-xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="font-mono-code text-xs text-[var(--muted)] text-center sm:text-left">
-        © 2026 Ikram Daffa · Full-Stack Web Developer
+      <div class="text-xs text-[var(--muted)] text-center sm:text-left">
+        © 2026 Ikram Daffa — Full-Stack Web Developer
       </div>
       <div class="flex flex-wrap gap-2.5">
         <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="btn-tactile-sm">GitHub</a>
