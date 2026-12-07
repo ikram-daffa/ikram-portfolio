@@ -56,56 +56,256 @@
   </nav>
 
   <main class="flex-1 max-w-screen-xl mx-auto px-4 sm:px-6 py-12">
-    <div class="mb-10 space-y-3">
-      <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="cv_title">
-        Curriculum Vitae
-      </h1>
-      <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="cv_lead">
-        Tinjau ringkasan profil dan rekam jejak teknis saya secara langsung atau unduh dokumen resmi dalam format PDF.
-      </p>
+    <!-- PAGE HEADER & ACTIONS -->
+    <div class="flex flex-wrap items-end justify-between gap-6 mb-8">
+      <div class="space-y-3">
+        <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="cv_title">
+          Curriculum Vitae
+        </h1>
+        <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="cv_lead">
+          Tinjau ringkasan profil dan rekam jejak teknis saya secara langsung atau unduh dokumen resmi dalam format PDF.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="cv.pdf" download class="btn-tactile-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          <span>Unduh CV (PDF)</span>
+        </a>
+        <a href="cv.pdf" target="_blank" rel="noopener" class="btn-tactile-secondary">
+          <span>Buka PDF Penuh</span>
+          <svg class="icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </div>
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-      <div class="lg:col-span-5 space-y-6">
-        <div class="tactile-card spotlight-card space-y-5">
-          <div class="space-y-2">
-            <h2 class="font-display text-2xl font-bold">Unduh Dokumen CV</h2>
-            <p class="text-sm text-[var(--muted)] leading-relaxed">
-              Dokumen ini memuat ringkasan profil, kompetensi teknis pengembangan perangkat lunak, riwayat pendidikan, serta rekam jejak pembuatan aplikasi.
+    <!-- VIEW SWITCHER TABS (Flowbite Tabs) -->
+    <div class="mb-7 border-b border-[var(--border)] pb-4">
+      <ul class="flex flex-wrap gap-2.5" id="cv-tabs" data-tabs-toggle="#cv-tab-content" role="tablist">
+        <li role="presentation">
+          <button class="btn-tactile-sm" id="digital-cv-tab" data-tabs-target="#digital-cv-panel" type="button" role="tab" aria-controls="digital-cv-panel" aria-selected="true">
+            Lembar CV Digital Interaktif
+          </button>
+        </li>
+        <li role="presentation">
+          <button class="btn-tactile-sm" id="pdf-cv-tab" data-tabs-target="#pdf-cv-panel" type="button" role="tab" aria-controls="pdf-cv-panel" aria-selected="false">
+            Pratinjau Dokumen PDF (A4)
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <div id="cv-tab-content">
+      <!-- TAB 1: INTERACTIVE DIGITAL RESUME SHEET -->
+      <div class="hidden" id="digital-cv-panel" role="tabpanel" aria-labelledby="digital-cv-tab">
+        <article class="tactile-frame max-w-5xl mx-auto border-t-4 border-t-[var(--accent)]">
+          <!-- Resume Header -->
+          <div class="p-6 sm:p-9 bg-[var(--surface-subtle)]/55 border-b border-[var(--border)] flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div class="space-y-2.5 min-w-0">
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold">Ikram Daffa</h2>
+              <p class="text-base font-semibold text-[var(--accent-text)]">Full-Stack Web Developer &amp; UI/UX Builder</p>
+
+              <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs sm:text-sm text-[var(--muted)]">
+                <span class="inline-flex items-center gap-1.5">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Bogor, Indonesia
+                </span>
+                <a href="https://wa.me/6285183125418" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-mono-code text-xs hover:underline">
+                  +62 851-8312-5418
+                </a>
+                <a href="mailto:eldafdra@gmail.com" class="inline-flex items-center gap-1.5 font-mono-code text-xs hover:underline">
+                  eldafdra@gmail.com
+                </a>
+                <a href="https://portofolioikram.vercel.app" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-mono-code text-xs hover:underline">
+                  portofolioikram.vercel.app
+                </a>
+                <a href="https://github.com/ikram-daffa" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-mono-code text-xs hover:underline">
+                  github.com/ikram-daffa
+                </a>
+              </div>
+            </div>
+
+            <div class="w-24 h-28 rounded-xl overflow-hidden border border-[var(--border)] bg-[#c81e2b] shrink-0">
+              <img src="fotopp.jpg" alt="Ikram Daffa" class="w-full h-[114%] object-cover object-[center_12%]">
+            </div>
+          </div>
+
+          <!-- Executive Summary -->
+          <div class="px-6 sm:px-9 py-6 border-b border-[var(--border)]">
+            <p class="text-sm sm:text-base text-[var(--muted)] leading-relaxed">
+              <strong class="text-[var(--ink)]">Full-Stack Web Developer</strong> yang berfokus merancang serta membangun aplikasi web modern, cepat, dan siap produksi menggunakan ekosistem <strong class="text-[var(--ink)]">React, Next.js, TypeScript, Node.js, dan Laravel</strong>. Berpengalaman mengimplementasikan sistem pembayaran digital <strong class="text-[var(--ink)]">QRIS &amp; PPOB</strong>, arsitektur basis data relasional (PostgreSQL, Prisma ORM, MySQL), dashboard analitik operasional real-time, serta otomatisasi deployment cloud di <strong class="text-[var(--ink)]">Vercel</strong>.
             </p>
           </div>
 
-          <div class="flex flex-col gap-3">
-            <a href="cv.pdf" download class="btn-tactile-primary w-full">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-              <span>Unduh CV Resmi (PDF)</span>
-            </a>
-            <a href="cv.pdf" target="_blank" rel="noopener" class="btn-tactile-secondary w-full">
-              <span>Buka Dokumen di Tab Baru</span>
-              <svg class="icon-ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-            </a>
-          </div>
-        </div>
+          <!-- 2-Column Resume Body -->
+          <div class="p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-9">
+            <!-- Main Column: Production Projects -->
+            <div class="lg:col-span-7 space-y-6">
+              <h3 class="font-display text-lg font-bold pb-2.5 border-b border-[var(--border)]">
+                Portofolio &amp; Proyek Aplikasi Produksi
+              </h3>
 
-        <div class="tactile-card spotlight-card space-y-3">
-          <h3 class="font-display text-lg font-bold">Intisari Profil</h3>
-          <ul class="space-y-2.5 text-sm text-[var(--muted)]">
-            <li><strong class="text-[var(--ink)]">Nama:</strong> Ikram Daffa</li>
-            <li><strong class="text-[var(--ink)]">Bidang:</strong> Full-Stack Web Development</li>
-            <li><strong class="text-[var(--ink)]">Domisili:</strong> Bogor, Jawa Barat, Indonesia</li>
-            <li><strong class="text-[var(--ink)]">GitHub:</strong> <span class="font-mono-code text-xs">github.com/ikram-daffa</span></li>
-            <li><strong class="text-[var(--ink)]">Email:</strong> <span class="font-mono-code text-xs">eldafdra@gmail.com</span></li>
-          </ul>
-        </div>
+              <div class="divide-y divide-[var(--border)] space-y-5">
+                <div class="pt-1 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-base">DraPay: Platform PPOB &amp; Pembayaran Digital</h4>
+                    <a href="https://dra-pay.vercel.app" target="_blank" rel="noopener" class="badge-pill accent font-mono-code">dra-pay.vercel.app</a>
+                  </div>
+                  <p class="font-mono-code text-xs text-[var(--muted)]">Next.js · React · TypeScript · Prisma ORM · PostgreSQL · QRIS</p>
+                  <p class="text-sm text-[var(--muted)] leading-relaxed">
+                    Membangun platform transaksi produk digital otomatis 24 jam untuk pengisian pulsa, paket data, token listrik PLN, e-wallet, dan voucher gim dengan sistem pembayaran QRIS terintegrasi serta pelacakan status pesanan.
+                  </p>
+                </div>
+
+                <div class="pt-5 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-base">KEBAB SIMPANG: Pemesanan Online &amp; Admin KPI</h4>
+                    <a href="https://kebab-simpang.vercel.app" target="_blank" rel="noopener" class="badge-pill accent font-mono-code">kebab-simpang.vercel.app</a>
+                  </div>
+                  <p class="font-mono-code text-xs text-[var(--muted)]">Node.js · Express 5 · Neon PostgreSQL · SQLite · QRIS Dinamis</p>
+                  <p class="text-sm text-[var(--muted)] leading-relaxed">
+                    Mengembangkan aplikasi pemesanan kuliner multi-halaman (12 halaman) dilengkapi keranjang belanja persisten, verifikasi QRIS kode unik 3 digit, pemantauan status pesanan 4 tahap secara real-time, serta dashboard Admin KPI dengan ekspor CSV.
+                  </p>
+                </div>
+
+                <div class="pt-5 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-base">LuckVault: Platform Web Interaktif &amp; E-Wallet</h4>
+                    <a href="https://luckvault-game.vercel.app" target="_blank" rel="noopener" class="badge-pill accent font-mono-code">luckvault-game.vercel.app</a>
+                  </div>
+                  <p class="font-mono-code text-xs text-[var(--muted)]">Next.js · TypeScript · Google OAuth · QRIS Top-Up · Upstash Redis</p>
+                  <p class="text-sm text-[var(--muted)] leading-relaxed">
+                    Merancang aplikasi web interaktif dengan autentikasi Google OAuth, sinkronisasi akun lintas perangkat, pengisian saldo QRIS otomatis, penukaran voucher pulsa, serta pencatatan riwayat transaksi pengguna.
+                  </p>
+                </div>
+
+                <div class="pt-5 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-base">WELDPRO: Company Profile Bengkel Las &amp; Fabrikasi</h4>
+                    <a href="https://bengkellas.vercel.app" target="_blank" rel="noopener" class="badge-pill accent font-mono-code">bengkellas.vercel.app</a>
+                  </div>
+                  <p class="font-mono-code text-xs text-[var(--muted)]">HTML5 · Tailwind CSS · JavaScript · Responsive Architecture</p>
+                  <p class="text-sm text-[var(--muted)] leading-relaxed">
+                    Merancang situs web profil perusahaan konstruksi metal dan fabrikasi besi profesional dengan galeri dokumentasi proyek dinamis, tata letak responsif, serta integrasi layanan konsultasi pelanggan.
+                  </p>
+                </div>
+
+                <div class="pt-5 space-y-1.5">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-base">Aplikasi Toko Kelontong: Manajemen Produk Ritel</h4>
+                    <a href="https://tokokelontongvercel.vercel.app" target="_blank" rel="noopener" class="badge-pill accent font-mono-code">tokokelontongvercel.vercel.app</a>
+                  </div>
+                  <p class="font-mono-code text-xs text-[var(--muted)]">Laravel 12 · PHP · Bootstrap 5 · MySQL · MVC CRUD</p>
+                  <p class="text-sm text-[var(--muted)] leading-relaxed">
+                    Membangun sistem informasi pengelolaan data katalog produk, autentikasi pengelola toko, pengelompokan kategori barang, serta pemantauan inventaris ritel berbasis kerangka kerja Laravel 12.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sidebar Column: Skills, Education, Competencies -->
+            <div class="lg:col-span-5 lg:border-l lg:border-[var(--border)] lg:pl-8 space-y-7">
+              <section class="space-y-4">
+                <h3 class="font-display text-lg font-bold pb-2.5 border-b border-[var(--border)]">
+                  Keahlian Teknis
+                </h3>
+
+                <div class="space-y-2">
+                  <div class="text-xs font-semibold text-[var(--ink)]">Frontend &amp; Antarmuka</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="badge-pill accent">React 19</span>
+                    <span class="badge-pill accent">Next.js 15</span>
+                    <span class="badge-pill accent">TypeScript</span>
+                    <span class="badge-pill">JavaScript</span>
+                    <span class="badge-pill">Tailwind CSS</span>
+                    <span class="badge-pill">Bootstrap 5</span>
+                    <span class="badge-pill">HTML5 &amp; CSS3</span>
+                    <span class="badge-pill">Vite</span>
+                    <span class="badge-pill">Figma UI/UX</span>
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <div class="text-xs font-semibold text-[var(--ink)]">Backend &amp; Basis Data</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="badge-pill accent">Node.js</span>
+                    <span class="badge-pill accent">Express 5</span>
+                    <span class="badge-pill accent">Laravel 12</span>
+                    <span class="badge-pill">PHP</span>
+                    <span class="badge-pill accent">Prisma ORM</span>
+                    <span class="badge-pill accent">PostgreSQL (Neon)</span>
+                    <span class="badge-pill">MySQL</span>
+                    <span class="badge-pill">SQLite</span>
+                    <span class="badge-pill">Upstash Redis</span>
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <div class="text-xs font-semibold text-[var(--ink)]">Cloud, Integrasi &amp; Perangkat</div>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="badge-pill accent">Vercel Cloud</span>
+                    <span class="badge-pill">QRIS &amp; PPOB</span>
+                    <span class="badge-pill">Google OAuth</span>
+                    <span class="badge-pill">REST API</span>
+                    <span class="badge-pill">Git &amp; GitHub</span>
+                    <span class="badge-pill">VS Code</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="space-y-3">
+                <h3 class="font-display text-lg font-bold pb-2.5 border-b border-[var(--border)]">
+                  Pendidikan Formal
+                </h3>
+                <div class="divide-y divide-[var(--border)] text-sm">
+                  <div class="py-2.5">
+                    <div class="flex justify-between items-baseline gap-2">
+                      <strong class="font-semibold">SMK Bina Mandiri Multimedia</strong>
+                      <span class="font-mono-code text-xs text-[var(--muted)]">2025 – Sekarang</span>
+                    </div>
+                    <p class="text-xs text-[var(--muted)]">Rekayasa Perangkat Lunak (RPL) — Bogor</p>
+                  </div>
+                  <div class="py-2.5 flex justify-between items-baseline gap-2">
+                    <strong class="font-semibold">SMPIT Darul Muqorrobin</strong>
+                    <span class="font-mono-code text-xs text-[var(--muted)]">2024</span>
+                  </div>
+                  <div class="py-2.5 flex justify-between items-baseline gap-2">
+                    <strong class="font-semibold">MTS Darunnajah 2 Cipining</strong>
+                    <span class="font-mono-code text-xs text-[var(--muted)]">2022 – 2023</span>
+                  </div>
+                  <div class="py-2.5 flex justify-between items-baseline gap-2">
+                    <strong class="font-semibold">SDIT Tunas Islam Global</strong>
+                    <span class="font-mono-code text-xs text-[var(--muted)]">2015 – 2021</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="space-y-3">
+                <h3 class="font-display text-lg font-bold pb-2.5 border-b border-[var(--border)]">
+                  Kompetensi Kerja &amp; Bahasa
+                </h3>
+                <ul class="space-y-2 text-sm text-[var(--muted)]">
+                  <li>• Analisis Arsitektur Sistem &amp; Problem Solving</li>
+                  <li>• Debugging Sistematis &amp; Kualitas Kode Bersih</li>
+                  <li>• Komunikasi Teknis &amp; Koordinasi Tim</li>
+                  <li>• Bahasa Indonesia (Utama) &amp; Inggris (Dokumentasi Teknis)</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <div class="lg:col-span-7 tactile-frame">
-        <div class="tactile-frame__bar">
-          <span class="viewport-domain font-mono-code">cv.pdf</span>
-          <span>Format A4</span>
-        </div>
-        <div class="h-[680px] bg-white">
-          <iframe src="cv.pdf" title="Pratinjau Curriculum Vitae Ikram Daffa" class="w-full h-full border-0"></iframe>
+      <!-- TAB 2: EMBEDDED PDF VIEWER -->
+      <div class="hidden" id="pdf-cv-panel" role="tabpanel" aria-labelledby="pdf-cv-tab">
+        <div class="tactile-frame max-w-5xl mx-auto">
+          <div class="tactile-frame__bar">
+            <span class="viewport-domain">cv.pdf</span>
+            <span>Dokumen Cetak A4 (1 Halaman)</span>
+          </div>
+          <div class="h-[820px] bg-white">
+            <iframe src="cv.pdf" title="Pratinjau Curriculum Vitae Ikram Daffa" class="w-full h-full border-0"></iframe>
+          </div>
         </div>
       </div>
     </div>
