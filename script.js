@@ -34,6 +34,7 @@ const I18N = {
     btn_copy: "Salin",
     loc_bogor_id: "Bogor, Indonesia",
     loc_bogor_jb: "Bogor, Jawa Barat",
+    clock_label_local: "Waktu Lokal Bogor",
     footer_copy: "© 2026 Ikram Daffa — Pengembang Web Full-Stack",
 
     /* Home (index.html) */
@@ -230,6 +231,7 @@ const I18N = {
     btn_copy: "Copy",
     loc_bogor_id: "Bogor, Indonesia",
     loc_bogor_jb: "Bogor, West Java",
+    clock_label_local: "Bogor Local Time",
     footer_copy: "© 2026 Ikram Daffa — Full-Stack Web Developer",
 
     /* Home (index.html) */
@@ -471,25 +473,43 @@ const PAGE_LABELS = {
   // 5. Smooth Page Transition Curtain
   initPageTransitions();
 
-  // 6. Live Bogor Clock (Calm HH:MM format — fits mobile without clipping)
+  // 6. Live Bogor Timepiece (Tabular-nums, multi-placement across all 7 pages)
   function updateClock() {
-    const el = document.getElementById("bogorClock");
-    if (!el) return;
     const isEn = (document.documentElement.getAttribute("lang") || "id") === "en";
+    const tzLabel = isEn ? "UTC+7" : "WIB";
+    let fullTime = `--:--:-- ${tzLabel}`;
+    let shortTime = `--:-- ${tzLabel}`;
+
     try {
-      const str = new Intl.DateTimeFormat("en-GB", {
+      const now = new Date();
+      const hms = new Intl.DateTimeFormat("en-GB", {
         timeZone: "Asia/Jakarta",
         hour: "2-digit",
         minute: "2-digit",
+        second: "2-digit",
         hour12: false
-      }).format(new Date());
-      el.textContent = isEn ? `Bogor, ${str} UTC+7` : `Bogor, ${str} WIB`;
+      }).format(now);
+      const hm = hms.slice(0, 5);
+      fullTime = `${hms} ${tzLabel}`;
+      shortTime = `${hm} ${tzLabel}`;
     } catch (_) {
-      el.textContent = isEn ? "Bogor, UTC+7" : "Bogor, WIB";
+      fullTime = tzLabel;
+      shortTime = tzLabel;
     }
+
+    document.querySelectorAll("[data-clock]").forEach(el => {
+      const fmt = el.getAttribute("data-clock");
+      if (fmt === "short-city") {
+        el.textContent = `Bogor, ${shortTime}`;
+      } else if (fmt === "city-full") {
+        el.textContent = `Bogor, ${fullTime}`;
+      } else {
+        el.textContent = fullTime;
+      }
+    });
   }
   updateClock();
-  setInterval(updateClock, 15000);
+  setInterval(updateClock, 1000);
 
   // 7. Copy Buttons
   document.querySelectorAll("[data-copy]").forEach(btn => {
