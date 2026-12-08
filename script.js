@@ -37,10 +37,8 @@ const I18N = {
     footer_copy: "© 2026 Ikram Daffa — Pengembang Web Full-Stack",
 
     /* Home (index.html) */
-    badge_status: "Full-Stack Web Developer & UI/UX Builder",
-    hero_title_1: "Membangun",
-    hero_title_hi: "aplikasi web modern",
-    hero_title_2: "dengan arsitektur tangguh dan antarmuka presisi.",
+    badge_status: "Pengembang Web Full-Stack",
+    hero_headline: "Membangun aplikasi web modern dengan arsitektur tangguh dan antarmuka presisi.",
     hero_desc: "Saya Ikram Daffa, pengembang web Full-Stack yang berfokus menciptakan produk digital berkinerja tinggi menggunakan React, Next.js, TypeScript, Node.js, dan Laravel, mulai dari platform pembayaran QRIS & PPOB hingga dashboard analitik real-time.",
     btn_projects: "Jelajahi Proyek",
     btn_github: "Profil GitHub",
@@ -134,6 +132,20 @@ const I18N = {
     /* Education (education.html) */
     edu_title: "Riwayat Pendidikan Formal",
     edu_lead: "Perjalanan akademik dari jenjang pendidikan dasar hingga pendalaman bidang Rekayasa Perangkat Lunak.",
+    edu_panel_title: "Fokus Studi & Kurikulum Keahlian",
+    edu_lbl_school: "Institusi Aktif",
+    edu_lbl_program: "Bidang Keahlian",
+    edu_val_program: "Rekayasa Perangkat Lunak (RPL)",
+    edu_lbl_location: "Lokasi",
+    edu_focus_h3: "Bidang Pendalaman Teknis",
+    edu_f1_title: "Rekayasa Aplikasi Web Full-Stack",
+    edu_f1_desc: "Pengembangan aplikasi web modern sisi klien dan server menggunakan React, Next.js, Node.js, serta Laravel.",
+    edu_f2_title: "Arsitektur Basis Data Relasional",
+    edu_f2_desc: "Pemodelan skema data, relasi tabel, kueri SQL, serta integrasi ORM dengan PostgreSQL, MySQL, dan Prisma.",
+    edu_f3_title: "Algoritma, API & Manajemen Kode",
+    edu_f3_desc: "Pemrograman terstruktur, integrasi pembayaran digital QRIS, pengelolaan versi Git, dan rilis cloud di Vercel.",
+    edu_btn_projects: "Lihat Implementasi Proyek",
+    edu_btn_cv: "Buka Curriculum Vitae",
     edu_1_year: "2025 — Sekarang",
     edu_1_badge: "Pendidikan Aktif",
     edu_1_major: "Kompetensi Keahlian: Rekayasa Perangkat Lunak (RPL) — Bogor",
@@ -221,10 +233,8 @@ const I18N = {
     footer_copy: "© 2026 Ikram Daffa — Full-Stack Web Developer",
 
     /* Home (index.html) */
-    badge_status: "Full-Stack Web Developer & UI/UX Builder",
-    hero_title_1: "Engineering",
-    hero_title_hi: "modern web apps",
-    hero_title_2: "with solid architecture and refined interfaces.",
+    badge_status: "Full-Stack Web Developer",
+    hero_headline: "Engineering modern web applications with solid architecture and refined interfaces.",
     hero_desc: "I am Ikram Daffa, a Full-Stack Web Developer building high-performance digital products with React, Next.js, TypeScript, Node.js, and Laravel, spanning automated QRIS & PPOB payment platforms to real-time analytics dashboards.",
     btn_projects: "Explore Projects",
     btn_github: "GitHub Profile",
@@ -318,6 +328,20 @@ const I18N = {
     /* Education (education.html) */
     edu_title: "Formal Education History",
     edu_lead: "Academic progression from primary school through specialized vocational training in Software Engineering.",
+    edu_panel_title: "Academic Focus & Core Curriculum",
+    edu_lbl_school: "Current Institution",
+    edu_lbl_program: "Specialization",
+    edu_val_program: "Software Engineering",
+    edu_lbl_location: "Location",
+    edu_focus_h3: "Core Technical Subjects",
+    edu_f1_title: "Full-Stack Web Application Engineering",
+    edu_f1_desc: "Client and server web application development using React, Next.js, Node.js, and Laravel.",
+    edu_f2_title: "Relational Database Architecture",
+    edu_f2_desc: "Data schema modeling, relational tables, SQL queries, and ORM integration with PostgreSQL, MySQL, and Prisma.",
+    edu_f3_title: "Algorithms, REST APIs & Version Control",
+    edu_f3_desc: "Structured programming, automated QRIS payment integration, Git version control, and cloud deployments on Vercel.",
+    edu_btn_projects: "View Project Implementations",
+    edu_btn_cv: "Open Curriculum Vitae",
     edu_1_year: "2025 — Present",
     edu_1_badge: "Current",
     edu_1_major: "Major: Software Engineering — Bogor",
@@ -447,7 +471,7 @@ const PAGE_LABELS = {
   // 5. Smooth Page Transition Curtain
   initPageTransitions();
 
-  // 6. Live Bogor Clock
+  // 6. Live Bogor Clock (Calm HH:MM format — fits mobile without clipping)
   function updateClock() {
     const el = document.getElementById("bogorClock");
     if (!el) return;
@@ -457,7 +481,6 @@ const PAGE_LABELS = {
         timeZone: "Asia/Jakarta",
         hour: "2-digit",
         minute: "2-digit",
-        second: "2-digit",
         hour12: false
       }).format(new Date());
       el.textContent = isEn ? `Bogor, ${str} UTC+7` : `Bogor, ${str} WIB`;
@@ -466,7 +489,7 @@ const PAGE_LABELS = {
     }
   }
   updateClock();
-  setInterval(updateClock, 1000);
+  setInterval(updateClock, 15000);
 
   // 7. Copy Buttons
   document.querySelectorAll("[data-copy]").forEach(btn => {
@@ -483,7 +506,7 @@ const PAGE_LABELS = {
     });
   });
 
-  // 8. Project Filter Buttons
+  // 8. Project Filter Buttons (with smooth panel settle)
   const filterBtns = document.querySelectorAll("[data-filter]");
   if (filterBtns.length) {
     filterBtns.forEach(btn => {
@@ -491,13 +514,38 @@ const PAGE_LABELS = {
         const group = btn.getAttribute("data-filter");
         filterBtns.forEach(b => b.classList.remove("active-filter"));
         btn.classList.add("active-filter");
+        let idx = 0;
         document.querySelectorAll("[data-cat]").forEach(card => {
           const cat = card.getAttribute("data-cat") || "";
-          card.style.display = (group === "all" || cat.includes(group)) ? "" : "none";
+          const show = group === "all" || cat.includes(group);
+          card.style.display = show ? "" : "none";
+          if (show) {
+            card.classList.remove("panel-animate-in");
+            void card.offsetWidth;
+            card.style.animationDelay = `${Math.min(idx * 45, 180)}ms`;
+            card.classList.add("panel-animate-in");
+            idx++;
+          }
         });
       });
     });
   }
+
+  // 8b. Smooth Tab Panel Transitions & Staggered Scroll Reveal
+  document.querySelectorAll("[role='tab'][data-tabs-target]").forEach(tab => {
+    tab.addEventListener("click", () => {
+      const targetSel = tab.getAttribute("data-tabs-target");
+      if (!targetSel) return;
+      const panel = document.querySelector(targetSel);
+      if (panel) {
+        panel.classList.remove("panel-animate-in");
+        void panel.offsetWidth;
+        panel.classList.add("panel-animate-in");
+      }
+    });
+  });
+
+  initFluidScrollReveal();
 
   // 9. Contact Form Dispatch (Localized ID / EN)
   const contactForm = document.getElementById("contactForm");
@@ -689,6 +737,18 @@ function applyLanguage(lang) {
   });
   const pdfNameEl = document.getElementById("cvPdfFilename");
   if (pdfNameEl) pdfNameEl.textContent = pdfFile;
+}
+
+function initFluidScrollReveal() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const targets = document.querySelectorAll(".tactile-frame, .tactile-card");
+  let staggerIndex = 0;
+  targets.forEach(el => {
+    if (el.closest("#preview-modal") || el.closest(".hidden")) return;
+    el.style.setProperty("--stagger", `${Math.min(staggerIndex * 45, 225)}ms`);
+    el.classList.add("stagger-in");
+    staggerIndex++;
+  });
 }
 
 function showToast(msg) {

@@ -16,9 +16,11 @@
   <nav class="site-navbar sticky top-0 z-40 w-full">
     <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4 sm:px-6 py-3 sm:py-3.5">
       <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 min-w-0">
-        <span class="brand-monogram shrink-0">ID</span>
+        <span class="brand-monogram shrink-0" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7v10"/><path d="M11.5 7H15a5 5 0 0 1 0 10h-3.5V7Z"/></svg>
+        </span>
         <div class="leading-tight min-w-0">
-          <span class="block font-display font-bold text-base sm:text-lg truncate">Ikram Daffa</span>
+          <span class="block font-display font-semibold text-base sm:text-[1.05rem] truncate">Ikram Daffa</span>
           <span class="hidden sm:block text-xs text-[var(--muted)]" data-i18n="brand_role">Pengembang Web Full-Stack</span>
         </div>
       </a>
@@ -33,16 +35,16 @@
             <span class="slider-thumb"></span>
           </span>
         </label>
-        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-lg md:hidden" aria-controls="navbar-main" aria-expanded="false">
+        <button data-collapse-toggle="navbar-main" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm border border-[var(--border)] rounded-full bg-[var(--surface)] md:hidden" aria-controls="navbar-main" aria-expanded="false">
           <span class="sr-only" data-i18n="sr_menu">Buka menu navigasi</span>
-          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+          <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M1 1h15M1 7h15M1 13h15"/>
           </svg>
         </button>
       </div>
 
       <div class="hidden w-full md:block md:w-auto md:order-1" id="navbar-main">
-        <ul class="flex flex-col gap-1 p-3 md:p-0 mt-3 md:flex-row md:items-center md:gap-1 md:mt-0">
+        <ul class="flex flex-col gap-1 md:flex-row md:items-center md:gap-0.5">
           <li><a href="index.html" class="nav-item-link block" data-i18n="nav_home">Beranda</a></li>
           <li><a href="about.html" class="nav-item-link block" data-i18n="nav_about">Tentang Saya</a></li>
           <li><a href="skill.html" class="nav-item-link active block" aria-current="page" data-i18n="nav_skill">Keahlian</a></li>
@@ -57,7 +59,7 @@
 
   <main class="flex-1 w-full min-w-0 max-w-screen-xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
     <div class="mb-7 sm:mb-8 space-y-3">
-      <h1 class="font-display text-3xl sm:text-5xl font-extrabold" data-i18n="skill_title">
+      <h1 class="font-display text-3xl sm:text-5xl font-semibold" data-i18n="skill_title">
         Spesialisasi Teknis &amp; Perangkat Pengembangan
       </h1>
       <p class="text-base sm:text-lg text-[var(--muted)] prose-measure" data-i18n="skill_lead">
@@ -65,21 +67,21 @@
       </p>
     </div>
 
-    <!-- FLOWBITE INTERACTIVE TABS -->
-    <div class="mb-7 sm:mb-8 border-b border-[var(--border)] pb-4">
-      <ul class="flex flex-col sm:flex-row flex-wrap gap-2 sm:gap-2.5" id="skill-tabs" data-tabs-toggle="#skill-tab-content" role="tablist">
+    <!-- FLOWBITE SEGMENTED TABS -->
+    <div class="mb-7 sm:mb-8">
+      <ul class="segmented-track flex-col sm:inline-flex sm:flex-row" id="skill-tabs" data-tabs-toggle="#skill-tab-content" role="tablist">
         <li role="presentation" class="w-full sm:w-auto">
-          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="frontend-tab" data-tabs-target="#frontend-panel" type="button" role="tab" aria-controls="frontend-panel" aria-selected="true" data-i18n="skill_tab_1">
+          <button class="btn-tactile-sm w-full sm:w-auto" id="frontend-tab" data-tabs-target="#frontend-panel" type="button" role="tab" aria-controls="frontend-panel" aria-selected="true" data-i18n="skill_tab_1">
             Frontend &amp; Antarmuka Modern
           </button>
         </li>
         <li role="presentation" class="w-full sm:w-auto">
-          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="backend-tab" data-tabs-target="#backend-panel" type="button" role="tab" aria-controls="backend-panel" aria-selected="false" data-i18n="skill_tab_2">
+          <button class="btn-tactile-sm w-full sm:w-auto" id="backend-tab" data-tabs-target="#backend-panel" type="button" role="tab" aria-controls="backend-panel" aria-selected="false" data-i18n="skill_tab_2">
             Backend, ORM &amp; Basis Data
           </button>
         </li>
         <li role="presentation" class="w-full sm:w-auto">
-          <button class="btn-tactile-sm w-full sm:w-auto py-2.5 sm:py-1.5" id="cloud-tab" data-tabs-target="#cloud-panel" type="button" role="tab" aria-controls="cloud-panel" aria-selected="false" data-i18n="skill_tab_3">
+          <button class="btn-tactile-sm w-full sm:w-auto" id="cloud-tab" data-tabs-target="#cloud-panel" type="button" role="tab" aria-controls="cloud-panel" aria-selected="false" data-i18n="skill_tab_3">
             Cloud, Pembayaran &amp; Ekosistem Kerja
           </button>
         </li>
@@ -92,7 +94,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="tactile-card spotlight-card space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="font-display text-xl font-bold">React 19 &amp; Next.js 15</h2>
+              <h2 class="font-display text-xl font-semibold">React 19 &amp; Next.js 15</h2>
               <span class="badge-pill accent" data-i18n="sk_fe_1_tag">Framework Utama</span>
             </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_fe_1_desc">
@@ -102,7 +104,7 @@
 
           <div class="tactile-card spotlight-card space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="font-display text-xl font-bold">TypeScript &amp; JavaScript</h2>
+              <h2 class="font-display text-xl font-semibold">TypeScript &amp; JavaScript</h2>
               <span class="badge-pill accent" data-i18n="sk_fe_2_tag">Bahasa Utama</span>
             </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_fe_2_desc">
@@ -112,7 +114,7 @@
 
           <div class="tactile-card spotlight-card space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="font-display text-xl font-bold">Tailwind CSS, Bootstrap 5 &amp; Figma</h2>
+              <h2 class="font-display text-xl font-semibold">Tailwind CSS, Bootstrap 5 &amp; Figma</h2>
               <span class="badge-pill" data-i18n="sk_fe_3_tag">Styling &amp; UI/UX</span>
             </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_fe_3_desc">
@@ -122,7 +124,7 @@
 
           <div class="tactile-card spotlight-card space-y-3">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="font-display text-xl font-bold">HTML5, CSS3 &amp; Vite</h2>
+              <h2 class="font-display text-xl font-semibold">HTML5, CSS3 &amp; Vite</h2>
               <span class="badge-pill" data-i18n="sk_fe_4_tag">Fondasi Web</span>
             </div>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_fe_4_desc">
@@ -136,7 +138,7 @@
       <div class="hidden" id="backend-panel" role="tabpanel" aria-labelledby="backend-tab">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold">Node.js &amp; Express 5</h2>
+            <h2 class="font-display text-xl font-semibold">Node.js &amp; Express 5</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_be_1_desc">
               Pembuatan REST API berkinerja tinggi, pemrosesan pesanan multi-tahap, autentikasi sesi, serta pengelolaan ekspor data laporan.
             </p>
@@ -144,7 +146,7 @@
           </div>
 
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold">Laravel 12 &amp; PHP</h2>
+            <h2 class="font-display text-xl font-semibold">Laravel 12 &amp; PHP</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_be_2_desc">
               Pengembangan aplikasi manajemen inventaris dan katalog produk berarsitektur MVC yang rapi dan terstruktur.
             </p>
@@ -152,7 +154,7 @@
           </div>
 
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold">PostgreSQL (Neon), Prisma &amp; MySQL</h2>
+            <h2 class="font-display text-xl font-semibold">PostgreSQL (Neon), Prisma &amp; MySQL</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_be_3_desc">
               Pemodelan skema relasional, migrasi basis data terkelola dengan Prisma ORM, serta penyimpanan hybrid dengan SQLite &amp; Upstash Redis.
             </p>
@@ -165,7 +167,7 @@
       <div class="hidden" id="cloud-panel" role="tabpanel" aria-labelledby="cloud-tab">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold">Vercel Serverless Deployment</h2>
+            <h2 class="font-display text-xl font-semibold">Vercel Serverless Deployment</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_cl_1_desc">
               Otomatisasi rilis aplikasi produksi dari repositori GitHub ke jaringan edge dan serverless Vercel secara berkesinambungan.
             </p>
@@ -173,7 +175,7 @@
           </div>
 
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold" data-i18n="sk_cl_2_title">Integrasi QRIS, PPOB &amp; E-Wallet</h2>
+            <h2 class="font-display text-xl font-semibold" data-i18n="sk_cl_2_title">Integrasi QRIS, PPOB &amp; E-Wallet</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_cl_2_desc">
               Perancangan sistem verifikasi pembayaran kode unik 3 digit, alur top-up gim/pulsa, serta pencatatan mutasi saldo pengguna.
             </p>
@@ -181,7 +183,7 @@
           </div>
 
           <div class="tactile-card spotlight-card space-y-3">
-            <h2 class="font-display text-xl font-bold">Git, GitHub &amp; VS Code</h2>
+            <h2 class="font-display text-xl font-semibold">Git, GitHub &amp; VS Code</h2>
             <p class="text-sm text-[var(--muted)] leading-relaxed" data-i18n="sk_cl_3_desc">
               Pengelolaan versi kode sumber yang terstruktur, dokumentasi teknis repositori, serta proses debugging sistematis.
             </p>
